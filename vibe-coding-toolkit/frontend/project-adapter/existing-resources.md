@@ -1,0 +1,44 @@
+# Existing Resources
+
+Periksa di sini lalu verifikasi ke source code sebelum membuat function, utility, schema, atau struktur baru. Jangan anggap resource ada karena kategorinya tercantum. Belum ada → tulis "belum teridentifikasi", jangan karang contoh.
+
+## 1. Aturan
+
+- Cari di folder sesuai struktur aktual, function yang dipakai beberapa feature, schema validasi, dan script generator. Periksa implementasi dan cara pakai, bukan nama.
+- Pakai yang ada jika sesuai. Tidak memadai → kembangkan atau buat baru sesuai konvensi, jangan duplikasi.
+- Mengubah resource bersama: periksa semua pemakai, jaga kompatibilitas, uji yang terdampak, perbarui dokumen.
+- Business logic feature tidak masuk utility umum. Utility satu feature tetap lokal. Tanpa utility terlalu abstrak.
+- **Validasi:** frontend hanya untuk feedback; validasi wajib ada di backend. Pakai schema yang ada; pisahkan format dari business validation; error ikut format proyek.
+- **Generator:** sebelum menjalankan, cek command, overwrite atau delete, dan dependency; periksa hasilnya. Tidak jelas atau berisiko → jangan jalankan tanpa otorisasi.
+
+## 2. Daftar Resource Proyek
+
+Per entri: nama, lokasi, tujuan, parameter, return, cara pakai, batasan.
+
+Component global ada di `src/components/`; data kontak, navigasi, dan footer di `src/data/site.data.js`.
+
+- **`ImagePlaceholder`** (`image-placeholder.component.jsx`): slot gambar. Props `image {src, alt}`, `tone` (`light`/`dark`), `sizes`, `isPriority`, `isLabelHidden`, `fit` (`cover`/`contain`), `placeholderClassName` dan `labelClassName` (hanya berlaku saat placeholder). `src` kosong → placeholder; terisi → `next/image` mode `fill`. Parent wajib `relative`/`absolute` dan berukuran.
+- **`ButtonLink`** (`button-link.component.jsx`): link bergaya tombol. Props `href`, `variant` (`primary`/`outline`/`outline-light`/`ghost`/`white`), `hasArrow`, `icon` (node di depan teks), `className`. `href` berawalan `/` memakai `next/link`.
+- **`Icon`** (`icon.component.jsx`): ikon SVG inline. Props `name`, `className`. Ikon baru ditambahkan ke `ICON_PATHS`.
+- **`SectionHeader`**, **`Eyebrow`**, **`TitleLines`**: header section (eyebrow, judul per baris dengan aksen, paragraf dua kolom).
+- **`PageIntro`**: pembuka halaman dalam (breadcrumb, eyebrow, `h1`, deskripsi, `children`). Props `content {breadcrumb, eyebrow, title, description}` dan beberapa `*ClassName`.
+- **`FramedImage`**: gambar dengan blok bayangan dan garis aksen. Tinggi desktop lewat variabel CSS `--frame-height`.
+- **`ClosingCta`**: section ajakan di akhir halaman. Props `content {image, title, paragraphs, actions, footnote?, contacts?}`, `theme` (`navy`/`blue`), `isImageLeft`, `className`.
+- **`SiteHeader`**, **`SiteFooter`**: dirender di `src/app/layout.js`; jangan diulang di halaman. Menu aktif mengikuti pathname.
+- **Hook, utility global:** belum ada.
+- **API client:** belum teridentifikasi (axios terpasang, belum ada instance).
+- **Validasi:** Zod, `src/app/contact/quotation.schema.js` (`quotationSchema`, batas file `MAX_FILE_SIZE_MB` dan `ACCEPTED_FILE_EXTENSIONS`). Error per field: `{ [namaField]: pesan }`.
+- **Token desain** (`@theme` di `src/app/globals.css`): `--font-sans` (Manrope); warna `brand`, `brand-strong`, `brand-light`, `brand-tint`, `ink`, `copy`, `muted`, `surface`, `line`, `border`, `navy`, `navy-soft`, `night`; `--shadow-float`. Utility `container-page` (konten 1200px) dan `scrollbar-none`. Hanya tema terang.
+- **Aset:** logo (`public/logo-pelipack-hd.png`, `logo-pelipack-w-hd.png`) dan gambar home di `public/hero-section/`, `public/about-us-section/`. `file.svg`, `globe.svg`, `window.svg`, dan `src/app/favicon.ico` bawaan starter.
+
+### Generator: `plopfile.mjs` (opsional)
+
+Dipertahankan atas keputusan user. Tidak wajib dipakai.
+
+- **Command:** `npm run gen:feat`, `gen:init`, `gen:comp`. Argumen: satu prompt nama (`gen:init` tidak memakai jawabannya).
+- **Output:** semua action bertipe `add` tanpa template, sehingga menghasilkan file kosong.
+- **Penyimpangan dari `coding-conventions.md`:**
+  - `gen:init` menaruh folder global di dalam `src/app/`, bukan di `src/`.
+  - `gen:comp` memakai `_partials/` dan `_action/` serta nama `partials_x`, `hooks_x` (snake_case).
+  - `gen:feat` memakai nama contoh yang di-hardcode (`ProductCard`, `auth.store`), banyak tanpa ekstensi, dan membuat semua layer sekaligus.
+- **Jika dipakai:** ikuti aturan generator di bagian 1, lalu sesuaikan lokasi, nama, dan ekstensi hasilnya dengan `coding-conventions.md`. Hapus tidaknya folder atau file berlebih mengikuti persetujuan user. Membuat file manual juga boleh.
