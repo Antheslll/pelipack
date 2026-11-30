@@ -7,7 +7,7 @@ export const faqHero = {
   description:
     "Kami memahami bahwa setiap kebutuhan produksi memiliki pertimbangan tersendiri. Temukan informasi mengenai produk, material, spesifikasi, dan proses pemesanan kemasan Pelipack melalui pertanyaan yang sering diajukan.",
   jumpLabel: "Langsung ke",
-  image: { src: "", alt: "Gambar hero FAQ" },
+  image: { src: "/faq/31_faq-hero.avif", alt: "Gambar hero FAQ" },
   countLabel: "Pertanyaan",
   categoryCountPrefix: "dalam",
   categoryCountSuffix: "kategori",
@@ -73,7 +73,13 @@ export const faqCategories = [
       {
         number: "03",
         question: "Material apa saja yang tersedia untuk kebutuhan kemasan?",
-        answer: PENDING_ANSWER,
+        answer: [
+  {
+    type: "text",
+    value:
+      "Pelipack menyediakan berbagai jenis kertas, seperti Duplex, HVS, art paper, art karton, ivory, samson, kraft paper dan mika.",
+  },
+],
       },
     ],
   },
@@ -83,7 +89,13 @@ export const faqCategories = [
     name: "Desain & Kualitas Produksi",
     shortName: "Desain & Kualitas",
     questions: [
-      { number: "04", question: "Apakah Pelipack menerima desain dari pelanggan?", answer: PENDING_ANSWER },
+      { number: "04", question: "Apakah Pelipack menerima desain dari pelanggan?", answer: [
+  {
+    type: "text",
+    value:
+      "Kami menerima file desain Anda dan juga menyediakan jasa desain profesional jika diperlukan.",
+  },
+]},
       {
         number: "05",
         question: "Apakah pelanggan dapat melihat contoh cetakan sebelum produksi massal?",
@@ -99,7 +111,13 @@ export const faqCategories = [
       {
         number: "06",
         question: "Bagaimana Pelipack memastikan kesesuaian warna hasil cetak?",
-        answer: PENDING_ANSWER,
+        answer: [
+  {
+    type: "text",
+    value:
+      "Kami menggunakan standar warna CMYK dan proof cetak untuk memastikan akurasi warna.",
+  },
+],
       },
     ],
   },
@@ -112,9 +130,21 @@ export const faqCategories = [
       {
         number: "07",
         question: "Berapa minimum order untuk setiap jenis kemasan?",
-        answer: PENDING_ANSWER,
+        answer: [
+  {
+    type: "text",
+    value:
+      "Minimum pemesanan untuk setiap jenis kemasan adalah 1.000 pcs.",
+  },
+],
       },
-      { number: "08", question: "Berapa lama estimasi waktu produksi kemasan?", answer: PENDING_ANSWER },
+      { number: "08", question: "Berapa lama estimasi waktu produksi kemasan?", answer: [
+  {
+    type: "text",
+    value:
+      "Waktu produksi tergantung pada kompleksitas dan jumlah pesanan, biasanya berkisar antara 10-20 hari kerja.",
+  },
+] },
       {
         number: "09",
         question: "Bagaimana cara menentukan harga produksi kemasan?",
@@ -136,14 +166,20 @@ export const faqCategories = [
       {
         number: "10",
         question: "Apakah Pelipack menyediakan layanan pengiriman?",
-        answer: PENDING_ANSWER,
+        answer: [
+  {
+    type: "text",
+    value:
+      "Ya, kami dapat mengatur pengiriman langsung untuk daerah Jabodetabek dan ke seluruh Indonesia melalui expedisi kepercayaan kami.",
+  },
+],
       },
     ],
   },
 ];
 
 export const faqCta = {
-  image: { src: "", alt: "Gambar latar: tumpukan kemasan" },
+  image: { src: "/faq/32_faq-cta.avif", alt: "Gambar latar: tumpukan kemasan" },
   title: [
     { text: "Butuh Informasi Lebih Lanjut" },
     { text: "Mengenai Kebutuhan" },
@@ -154,8 +190,6 @@ export const faqCta = {
     "Apabila Anda membutuhkan informasi lebih lanjut mengenai produk, material, atau proses produksi kemasan, tim Pelipack siap membantu mendiskusikan kebutuhan Anda.",
   ],
   actions: [
-    { label: "Hubungi Tim Pelipack", href: contact.whatsappHref, icon: "phone" },
     { label: "Ajukan Permintaan Penawaran", href: "/contact#form", variant: "white", hasArrow: true },
   ],
-  footnote: `WhatsApp ${contact.phoneLabel} · ${contact.email} · Senin–Jumat 08.00–17.00`,
 };

@@ -17,12 +17,12 @@ export const capabilitiesSection = {
 
 // Item pertama tampil sebagai kartu besar.
 export const capabilities = [
-  { icon: "scissors", label: "Die Cutting", image: { src: "", alt: "Gambar Die Cutting" } },
-  { icon: "box", label: "Folding & Gluing", image: { src: "", alt: "Gambar Folding & Gluing" } },
+  { icon: "scissors", label: "Die Cutting", image: { src: "/home/Clip_path_group_8.avif", alt: "Gambar Die Cutting" } },
+  { icon: "box", label: "Folding & Gluing", image: { src: "/home/Clip_path_group_9.avif", alt: "Gambar Folding & Gluing" } },
   {
     icon: "shield-check",
     label: "Quality Control",
-    image: { src: "", alt: "Gambar Quality Control" },
+    image: { src: "/home/Clip_path_group_10.avif", alt: "Gambar Quality Control" },
   },
 ];
 

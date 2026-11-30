@@ -97,7 +97,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pb-[25px] pt-[23px] text-sm sm:flex-row sm:justify-between lg:mt-0">
+        <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pb-[25px] pr-20 pt-[23px] sm:pr-24 min-[1400px]:pr-0 text-sm sm:flex-row sm:justify-between lg:mt-0">
           <p>{footer.copyright}</p>
           <a href={footer.website.href} className="font-bold text-brand-light">
             {footer.website.label}

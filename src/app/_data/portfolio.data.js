@@ -18,18 +18,18 @@ export const portfolioItems = [
     category: "Soft Box · Cosmetics",
     name: "Kemasan Skincare Series",
     tags: ["Art Carton", "Matte Lamination", "Hot Foil"],
-    image: { src: "", alt: "Gambar Skincare Series" },
+    image: { src: "/home/10_pf-skincare.avif", alt: "Gambar Skincare Series" },
   },
   {
     category: "Soft Box · Food & Beverage",
     name: "Kemasan Cookies Window",
     tags: ["Ivory", "Glossy Lamination"],
-    image: { src: "", alt: "Gambar Cookies Window" },
+    image: { src: "/home/11_pf-food.avif", alt: "Gambar Cookies Window" },
   },
   {
     category: "Corrugated · Retail",
     name: "Mailer Box E-Commerce",
     tags: ["Corrugated Board", "Print Inside"],
-    image: { src: "", alt: "Gambar Mailer Box" },
+    image: { src: "/home/12_pf-mailer.avif", alt: "Gambar Mailer Box" },
   },
 ];

@@ -1,5 +1,5 @@
 export const about = {
-  image: { src: "/about-us-section/measuring-cardboard-images.avif", alt: "Gambar konsultasi spesifikasi" },
+  image: { src: "/home/14_intro.avif", alt: "Gambar konsultasi spesifikasi" },
   imageBadge: { number: "01", label: "Konsultasi Spesifikasi" },
   imageCard: { title: "Konsultasi Produk", caption: "sejak tahap awal proyek" },
   eyebrow: "Lebih dari sekadar cetak kemasan",

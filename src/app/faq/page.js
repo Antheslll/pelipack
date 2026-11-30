@@ -27,7 +27,7 @@ export default function FaqPage() {
           </div>
         </div>
       </div>
-      <ClosingCta content={faqCta} className="lg:min-h-[640px]" />
+      <ClosingCta content={faqCta} isImageWide className="lg:min-h-[640px]" />
     </main>
   );
 }

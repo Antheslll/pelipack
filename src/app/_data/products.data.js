@@ -18,8 +18,7 @@ export const products = [
       "Kemasan berbahan kertas dengan pilihan konstruksi, ukuran, dan finishing yang dapat disesuaikan berdasarkan kebutuhan produk.",
     application: "F&B, kosmetik, consumer goods",
     material: "Duplex, Ivory, Art Carton",
-    image: { src: "", alt: "Gambar Soft Box" },
-    href: "/products#soft-box",
+    image: { src: "/home/02_softbox.avif", alt: "Gambar Soft Box" },
   },
   {
     number: "02",
@@ -28,8 +27,7 @@ export const products = [
       "Kemasan berbahan corrugated board yang dirancang berdasarkan kebutuhan dimensi, konstruksi, dan fungsi pengemasan produk.",
     application: "Pengiriman, distribusi, e-commerce",
     material: "Corrugated Board, Kraft",
-    image: { src: "", alt: "Gambar Corrugated Box" },
-    href: "/products#corrugated-box",
+    image: { src: "/home/03_corrugated.avif", alt: "Gambar Corrugated Box" },
   },
   {
     number: "03",
@@ -39,7 +37,6 @@ export const products = [
     application: "Kemasan premium & gift set",
     material: "Board + kertas pelapis pilihan",
     tag: "Magnet · Drawer · Two-piece",
-    image: { src: "", alt: "Gambar Hard Box" },
-    href: "/products#hard-box",
+    image: { src: "/home/04_hardbox.avif", alt: "Gambar Hard Box" },
   },
 ];

@@ -16,12 +16,14 @@ export function IndustriesSection() {
             return (
               <li
                 key={industry.name}
-                className={`relative overflow-hidden rounded-2xl ${isFeatured ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}
+                className={`group/card relative isolate overflow-hidden rounded-2xl ${isFeatured ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}
               >
-                <ImagePlaceholder
-                  image={industry.image}
-                  sizes="(min-width: 1024px) 460px, (min-width: 640px) 50vw, 100vw"
-                />
+                <div className="absolute inset-0 transition-transform duration-500 ease-out group-focus-within/card:scale-110 group-hover/card:scale-110 motion-reduce:transition-none">
+                  <ImagePlaceholder
+                    image={industry.image}
+                    sizes="(min-width: 1024px) 460px, (min-width: 640px) 50vw, 100vw"
+                  />
+                </div>
                 <div
                   aria-hidden="true"
                   className="absolute inset-0 bg-linear-to-t from-navy/80 via-navy/20 via-45% to-transparent"

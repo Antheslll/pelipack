@@ -16,15 +16,14 @@ export const materialsSection = {
 export const materialFilterOrder = [
   "duplex",
   "art-carton",
-  "ivory",
   "corrugated-board",
   "kraft-paper",
+  "ivory",
   "samson-paper",
-  "mika",
   "sticker",
 ];
 
-const DEFAULT_GRAMMAGE = "Sesuai spesifikasi proyek";
+const DEFAULT_GRAMMAGE = "Sesuai Kebutuhan Produk";
 // TODO: teks berikut tidak tersedia pada desain; ganti dengan konten resmi.
 const PENDING_DESCRIPTION = "Deskripsi material akan dilengkapi.";
 const PENDING_APPLICATION = "Akan dilengkapi";
@@ -36,7 +35,7 @@ export const materials = [
     description: "Sisi depan putih ber-coating dengan sisi belakang abu-abu.",
     application: "Soft box F&B, consumer goods",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Duplex" },
+    image: { src: "/home/Generated Image (1).avif", alt: "Gambar Duplex" },
   },
   {
     id: "art-carton",
@@ -44,7 +43,7 @@ export const materials = [
     description: "Permukaan halus ber-coating untuk hasil cetak yang tajam.",
     application: "Kemasan retail & kosmetik",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Art Carton" },
+    image: { src: "/home/Generated Image (2).avif", alt: "Gambar Art Carton" },
   },
   {
     id: "corrugated-board",
@@ -52,7 +51,7 @@ export const materials = [
     description: "Struktur bergelombang (flute) untuk kekuatan dan perlindungan.",
     application: "Pengiriman & distribusi",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Corrugated Board" },
+    image: { src: "/home/Generated Image (3).avif", alt: "Gambar Corrugated Board" },
   },
   {
     id: "kraft-paper",
@@ -60,38 +59,30 @@ export const materials = [
     description: "Serat alami berwarna cokelat dengan tampilan natural.",
     application: "Kemasan natural & lifestyle",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Kraft Paper" },
+    image: { src: "/home/Generated Image (4).avif", alt: "Gambar Kraft Paper" },
   },
   {
     id: "ivory",
     name: "Ivory",
-    description: PENDING_DESCRIPTION,
-    application: PENDING_APPLICATION,
+    description: "Kedua sisi berwarna putih dengan permukaan halus dan ber-coating, cocok untuk kebutuhan cetak kemasan dengan tampilan premium.",
+    application: "Kemasan kosmetik, personal care, dan retail premium",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Ivory" },
+    image: { src: "/home/Clip path group (5).avif", alt: "Gambar Ivory" },
   },
   {
     id: "samson-paper",
     name: "Samson Paper",
-    description: PENDING_DESCRIPTION,
-    application: PENDING_APPLICATION,
+    description: "Kertas berwarna cokelat dengan karakter serat natural dan tampilan sederhana yang memberikan kesan ramah lingkungan.",
+    application: "Kemasan F&B, produk natural, dan lifestyle.",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Samson Paper" },
-  },
-  {
-    id: "mika",
-    name: "Mika",
-    description: PENDING_DESCRIPTION,
-    application: PENDING_APPLICATION,
-    grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Mika" },
+    image: { src: "/home/Clip path group (8).avif", alt: "Gambar Samson Paper" },
   },
   {
     id: "sticker",
     name: "Sticker",
-    description: PENDING_DESCRIPTION,
-    application: PENDING_APPLICATION,
+    description: "Material berperekat dengan berbagai pilihan permukaan dan karakteristik yang dapat disesuaikan dengan kebutuhan aplikasi.",
+    application: "Label produk, identitas kemasan, dan informasi produk.",
     grammage: DEFAULT_GRAMMAGE,
-    image: { src: "", alt: "Gambar Sticker" },
+    image: { src: "/home/Clip path group (7).avif", alt: "Gambar Sticker" },
   },
 ];
