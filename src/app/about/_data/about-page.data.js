@@ -10,7 +10,7 @@ export const aboutHero = {
   description:
     "Mitra produksi kemasan yang mendukung kebutuhan bisnis melalui solusi percetakan dan packaging custom.",
   tags: ["Printing", "Packaging Production", "Custom Packaging"],
-  image: { src: "", alt: "Gambar hero tentang kami" },
+  image: { src: "/about/15_about-hero.avif", alt: "Gambar hero tentang kami" },
   badge: "Mitra produksi dan manufaktur",
   foundedCard: {
     label: "Berdiri Sejak",
@@ -31,9 +31,9 @@ export const whoWeAre = {
     "Berawal dari bidang percetakan, Pelipack terus mengembangkan layanan untuk memenuhi kebutuhan kemasan berbagai jenis produk dan industri.",
     "Dengan fokus pada kebutuhan spesifikasi, pemilihan material, proses cetak, dan finishing, Pelipack hadir sebagai mitra produksi yang mendukung kebutuhan packaging perusahaan Anda.",
   ],
-  image: { src: "", alt: "Gambar koleksi kemasan" },
+  image: { src: "/about/16_about-collection.avif", alt: "Gambar koleksi kemasan" },
   imageBadge: "Contoh visual · koleksi kemasan",
-  detailImage: { src: "", alt: "Gambar finishing" },
+  detailImage: { src: "/about/seduh-tani.avif", alt: "Gambar finishing" },
   detailBadge: "Detail finishing",
   timeline: {
     start: { title: "1998", caption: "Berawal dari bidang percetakan" },
@@ -42,14 +42,14 @@ export const whoWeAre = {
 };
 
 export const aboutCta = {
-  image: { src: "", alt: "Gambar latar: susunan kemasan" },
+  image: { src: "/about/packaging_square.avif", alt: "Gambar latar: susunan kemasan" },
   title: [{ text: "Mari Diskusikan" }, { text: "Kebutuhan Kemasan", accent: "Anda." }],
   paragraphs: [
     "Setiap kebutuhan produksi memiliki spesifikasi yang berbeda. Sampaikan kebutuhan kemasan perusahaan Anda kepada tim Pelipack untuk mendiskusikan solusi yang sesuai.",
   ],
   actions: [
-    { label: "Konsultasikan Kebutuhan Anda", href: contact.whatsappHref, hasArrow: true },
-    { label: "Lihat Produk Kami", href: "/products", variant: "outline-light" },
+    { label: "Konsultasikan Kebutuhan Anda", href: "/contact", hasArrow: true },
+    { label: "Lihat Produk Kami", href: "/portfolio", variant: "outline-light" },
   ],
   contacts: [
     { icon: "phone", label: contact.phoneLabel, href: contact.phoneHref },

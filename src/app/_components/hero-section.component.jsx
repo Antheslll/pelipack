@@ -42,10 +42,10 @@ export function HeroSection() {
         </ul>
       </div>
 
-      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] lg:absolute lg:right-0 lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px] lg:w-[67%]">
+      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] lg:absolute lg:left-[33%] lg:right-[max(1.5rem,calc((100%-1200px)/2))] lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
         <ImagePlaceholder
           image={hero.image}
-          sizes="(min-width: 1024px) 67vw, 100vw"
+          sizes="(min-width: 1280px) 800px, (min-width: 1024px) 67vw, 100vw"
           isPriority
           placeholderClassName="!bg-linear-to-bl !from-[#a9b6bf] !to-[#eef1f3] lg:pl-24"
         />
@@ -59,7 +59,7 @@ export function HeroSection() {
         />
 
         <div
-          className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-[max(1.5rem,calc((100vw-1200px)/2))] lg:top-[47px] lg:h-[132px]"
+          className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-6 lg:top-[47px] lg:h-[132px]"
         >
           <span className="flex size-10 items-center justify-center rounded-[10px] bg-brand-tint text-brand">
             <Icon name="box" />
@@ -67,20 +67,6 @@ export function HeroSection() {
           <p className="mt-[15px] text-[15px] font-bold leading-5">{hero.categoryCard.title}</p>
           <p className="mt-1 text-xs text-copy">{hero.categoryCard.caption}</p>
         </div>
-
-        <a
-          href={hero.whatsapp.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="absolute bottom-6 right-6 flex flex-col items-end gap-3 lg:bottom-auto lg:right-[max(0.75rem,calc((100vw-1200px)/2-34px))] lg:top-[264px]"
-        >
-          <span className="flex size-[72px] items-center justify-center rounded-full bg-brand text-white shadow-float lg:mr-14">
-            <Icon name="phone" className="size-7" />
-          </span>
-          <span className="rounded-full bg-white px-3.5 py-2 text-[13px] font-bold shadow-float">
-            {hero.whatsapp.label}
-          </span>
-        </a>
       </div>
 
       <HeroHighlights />

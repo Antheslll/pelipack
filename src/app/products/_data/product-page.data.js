@@ -12,8 +12,8 @@ export const productHero = {
   description:
     "Pelipack menyediakan berbagai pilihan produk kemasan custom dengan pertimbangan material, dimensi, konstruksi, dan finishing sesuai kebutuhan serta karakteristik produk perusahaan Anda.",
   primaryCta: { label: "Jelajahi Produk", href: "#kategori" },
-  secondaryCta: { label: "Konsultasikan Spesifikasi", href: contact.whatsappHref },
-  image: { src: "", alt: "Gambar hero produk" },
+  secondaryCta: { label: "Konsultasikan Spesifikasi", href: "/contact#form" },
+  image: { src: "/products/18_prod-hero.avif", alt: "Gambar hero produk" },
   categoryCard: {
     title: "Kategori Produk",
     items: [
@@ -22,15 +22,6 @@ export const productHero = {
       { number: "03", name: "Hard Box", href: "#hard-box" },
     ],
   },
-  jumpLabel: "Lihat Detail",
-  jumpLinks: [
-    { label: "Soft Box", href: "#soft-box", isHighlighted: true },
-    { label: "Corrugated Box", href: "#corrugated-box" },
-    { label: "Hard Box", href: "#hard-box" },
-    { label: "Material", href: "#material" },
-    { label: "Printing & Finishing", href: "#finishing" },
-    { label: "Panduan Spesifikasi", href: "#panduan" },
-  ],
 };
 
 export const categorySection = {
@@ -54,7 +45,7 @@ export const categories = [
     description:
       "Pilihan kemasan custom dengan penyesuaian bentuk, dimensi, material, dan finishing berdasarkan kebutuhan produk.",
     link: { label: "Pelajari Soft Box", href: "#soft-box" },
-    image: { src: "", alt: "Gambar kategori Soft Box" },
+    image: { src: "/products/Clip path group (4).avif", alt: "Gambar kategori Soft Box" },
   },
   {
     number: "02",
@@ -62,7 +53,7 @@ export const categories = [
     description:
       "Kemasan berbahan corrugated board dengan spesifikasi konstruksi dan dimensi yang dapat disesuaikan berdasarkan kebutuhan pengemasan produk.",
     link: { label: "Pelajari Corrugated Box", href: "#corrugated-box" },
-    image: { src: "", alt: "Gambar kategori Corrugated Box" },
+    image: { src: "/products/Clip path group (2).avif", alt: "Gambar kategori Corrugated Box" },
   },
   {
     number: "03",
@@ -70,7 +61,7 @@ export const categories = [
     description:
       "Kemasan rigid dengan konstruksi kokoh dan tampilan premium, dengan pilihan ukuran, material, dan finishing sesuai kebutuhan produk.",
     link: { label: "Pelajari Hard Box", href: "#hard-box" },
-    image: { src: "", alt: "Gambar kategori Hard Box" },
+    image: { src: "/products/Clip path group (3).avif", alt: "Gambar kategori Hard Box" },
   },
 ];
 
@@ -99,9 +90,9 @@ export const softBox = {
   gallery: [
     {
       caption: "Variasi bentuk & ukuran",
-      image: { src: "", alt: "Gambar variasi bentuk Soft Box" },
+      image: { src: "/products/19_sb-main.avif", alt: "Gambar variasi bentuk Soft Box" },
     },
-    { caption: "Detail lipatan & struktur", image: { src: "", alt: "Gambar detail lipatan" } },
+    { caption: "Detail lipatan & struktur", image: { src: "/products/20_sb-fold.avif", alt: "Gambar detail lipatan" } },
     { caption: "Permukaan cetak", image: { src: "", alt: "Gambar permukaan cetak" } },
   ],
 };
@@ -121,13 +112,13 @@ export const corrugatedBox = {
   gallery: [
     {
       caption: "Tertutup, terbuka & variasi ukuran",
-      image: { src: "", alt: "Gambar variasi Corrugated Box" },
+      image: { src: "/products/22_cr-main.avif", alt: "Gambar variasi Corrugated Box" },
     },
     {
       caption: "Struktur corrugated & hasil cetak",
-      image: { src: "", alt: "Gambar struktur corrugated" },
+      image: { src: "/products/23_cr-corner.avif", alt: "Gambar struktur corrugated" },
     },
-    { caption: "Blank & kemasan jadi", image: { src: "", alt: "Gambar blank dan kemasan jadi" } },
+    { caption: "Blank & kemasan jadi", image: { src: "/products/24_cr-blanks.avif", alt: "Gambar blank dan kemasan jadi" } },
   ],
   specifications: [
     { icon: "box", label: "Konstruksi", value: "Sesuai fungsi pengemasan" },
@@ -161,9 +152,9 @@ export const hardBox = {
   ],
   cta: { label: "Konsultasikan Hard Box", href: contact.whatsappHref },
   gallery: [
-    { caption: "Struktur rigid box", image: { src: "", alt: "Gambar struktur rigid box" } },
-    { caption: "Detail sudut & konstruksi", image: { src: "", alt: "Gambar detail sudut" } },
-    { caption: "Interior kemasan", image: { src: "", alt: "Gambar interior kemasan" } },
+    { caption: "Struktur rigid box", image: { src: "/products/25_hb-main.avif", alt: "Gambar struktur rigid box" } },
+    { caption: "Detail sudut & konstruksi", image: { src: "/products/26_hb-corner.avif", alt: "Gambar detail sudut" } },
+    { caption: "Interior kemasan", image: { src: "/products/27_hb-interior.avif", alt: "Gambar interior kemasan" } },
   ],
 };
 
@@ -186,7 +177,7 @@ export const productMaterials = [
     description:
       "Pilihan material kertas untuk kebutuhan kemasan dengan karakteristik dan spesifikasi yang dapat disesuaikan.",
     application: "Soft Box",
-    image: { src: "", alt: "Gambar material Duplex" },
+    image: { src: "/home/Generated Image (1).avif", alt: "Gambar material Duplex" },
   },
   {
     number: "02",
@@ -194,7 +185,7 @@ export const productMaterials = [
     description:
       "Material berbasis kertas yang dapat digunakan sesuai kebutuhan aplikasi dan karakteristik hasil cetak.",
     application: "Soft Box & label",
-    image: { src: "", alt: "Gambar material Art Carton" },
+    image: { src: "/home/Generated Image (2).avif", alt: "Gambar material Art Carton" },
   },
   {
     number: "03",
@@ -202,7 +193,7 @@ export const productMaterials = [
     description:
       "Pilihan material kertas untuk kebutuhan kemasan dengan pertimbangan ketebalan dan spesifikasi produk.",
     application: "Soft Box",
-    image: { src: "", alt: "Gambar material Ivory" },
+    image: { src: "/home/Clip path group (5).avif", alt: "Gambar material Ivory" },
   },
   {
     number: "04",
@@ -210,38 +201,24 @@ export const productMaterials = [
     description:
       "Material bergelombang yang digunakan untuk kebutuhan konstruksi Corrugated Box.",
     application: "Corrugated Box",
-    image: { src: "", alt: "Gambar material Corrugated" },
+    image: { src: "/home/Generated Image (3).avif", alt: "Gambar material Corrugated" },
   },
+
   {
     number: "05",
-    name: "Mika",
-    description:
-      "Pilihan material mika untuk aplikasi kemasan tertentu sesuai kebutuhan produk.",
-    application: "Aplikasi tertentu",
-    image: { src: "", alt: "Gambar material Mika" },
-  },
-  {
-    number: "06",
     name: "Kertas Samson",
     description:
       "Material kertas dengan karakteristik warna dan tekstur khas untuk kebutuhan kemasan tertentu.",
     application: "Kemasan tertentu",
-    image: { src: "", alt: "Gambar Kertas Samson" },
+    image: { src: "/home/Clip path group (8).avif", alt: "Gambar Kertas Samson" },
   },
+
   {
-    number: "07",
-    name: "Karton Kraft",
-    description:
-      "Pilihan material karton kraft untuk kebutuhan kemasan dengan karakteristik material tertentu.",
-    application: "Kemasan tertentu",
-    image: { src: "", alt: "Gambar Karton Kraft" },
-  },
-  {
-    number: "08",
+    number: "06",
     name: "Sticker",
     description: "Material untuk kebutuhan label dan aplikasi perekat pada kemasan.",
     application: "Label & perekat",
-    image: { src: "", alt: "Gambar material Sticker" },
+    image: { src: "/home/Clip path group (7).avif", alt: "Gambar material Sticker" },
   },
 ];
 
@@ -261,7 +238,7 @@ export const printingSection = {
     title: "Offset Printing",
     description:
       "Proses cetak offset untuk kebutuhan produksi kemasan sesuai spesifikasi dan persiapan artwork.",
-    image: { src: "", alt: "Gambar offset printing" },
+    image: { src: "/products/1.avif", alt: "Gambar offset printing" },
   },
   finishingLabel: "Pilihan Finishing",
   notice:
@@ -275,7 +252,7 @@ export const productFinishings = [
     tabLabel: "Matte / Doff Lamination",
     name: "Matte / Doff",
     description: "Memberikan tampilan permukaan dengan efek matte.",
-    image: { src: "", alt: "Gambar finishing matte" },
+    image: { src: "/products/2.avif", alt: "Gambar finishing matte" },
   },
   {
     id: "glossy",
@@ -283,7 +260,7 @@ export const productFinishings = [
     tabLabel: "Glossy Lamination",
     name: "Glossy Lamination",
     description: "Menghasilkan permukaan dengan karakteristik mengilap.",
-    image: { src: "", alt: "Gambar finishing glossy" },
+    image: { src: "/products/Clip path group (11).avif", alt: "Gambar finishing glossy" },
   },
   {
     id: "emboss",
@@ -291,7 +268,7 @@ export const productFinishings = [
     tabLabel: "Emboss",
     name: "Emboss",
     description: "Memberikan efek timbul pada bagian tertentu di permukaan kemasan.",
-    image: { src: "", alt: "Gambar finishing emboss" },
+    image: { src: "/products/Clip path group (12).avif", alt: "Gambar finishing emboss" },
   },
 ];
 
@@ -303,7 +280,7 @@ export const specificationGuide = {
   ],
   description:
     "Informasi spesifikasi yang jelas membantu proses konsultasi dan persiapan produksi berjalan lebih terarah. Sebelum mengajukan kebutuhan kemasan, terdapat beberapa informasi yang dapat Anda persiapkan untuk membantu tim Pelipack memahami kebutuhan proyek.",
-  image: { src: "", alt: "Gambar pengukuran kemasan" },
+  image: { src: "/home/14_intro.avif", alt: "Gambar pengukuran kemasan" },
   checklist: {
     title: "Checklist Spesifikasi",
     items: [
@@ -356,7 +333,13 @@ export const specificationGuide = {
 };
 
 export const productCta = {
-  image: { src: "", alt: "Gambar latar: kemasan di podium" },
+  image: { src: "/products/prod-cta-1x1.avif", alt: "Gambar latar: kemasan di podium" },
+  // Warna tepi gambar (atas ke bawah, tiap 10%) agar latar menyatu dengan gambar.
+  // Perbarui jika gambar diganti, atau hapus untuk memakai warna tema.
+  backdrop: {
+    left: ["#1f86cc", "#1e88ce", "#1b88ce", "#1384c9", "#0a7dc5", "#0576c2", "#0071b8", "#0279bf", "#0983cc", "#0c82cf", "#0070bd"],
+    right: ["#0161a5", "#0062ab", "#0065ae", "#0066ae", "#006eb7", "#006fb9", "#0070bb", "#0070bd", "#0071be", "#0071be", "#0070bd"],
+  },
   title: [{ text: "Sudah Menentukan" }, { text: "Kebutuhan Kemasan Anda?" }],
   paragraphs: [
     "Sampaikan jenis kemasan, spesifikasi, material, serta jumlah produksi yang Anda perlukan.",
@@ -364,9 +347,6 @@ export const productCta = {
   ],
   actions: [
     { label: "Ajukan Permintaan Penawaran", href: "/contact#form", variant: "white", hasArrow: true },
-    { label: "Konsultasikan Produk Anda", href: contact.whatsappHref, variant: "outline-light" },
   ],
-  contacts: [
-    { icon: "phone", label: `WhatsApp ${contact.phoneLabel}`, href: contact.whatsappHref },
-  ],
+
 };

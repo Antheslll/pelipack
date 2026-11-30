@@ -10,7 +10,7 @@ export const advantagesSection = {
     "Kesesuaian spesifikasi, pilihan material, proses pengerjaan, dan komunikasi selama produksi merupakan bagian penting dalam setiap proyek pengadaan kemasan.",
     "Pelipack mengutamakan pemahaman terhadap kebutuhan pelanggan agar setiap proyek dapat dikonsultasikan dan dipersiapkan sesuai spesifikasi yang telah disepakati.",
   ],
-  cta: { label: "Ajukan Penawaran", href: "#penawaran" },
+  cta: { label: "Ajukan Penawaran", href: "/contact/#form" },
 };
 
 export const advantages = [

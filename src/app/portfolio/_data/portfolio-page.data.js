@@ -12,12 +12,12 @@ export const portfolioHero = {
     "Setiap brand memiliki kebutuhan kemasan dan spesifikasi yang berbeda. Kenali berbagai hasil pengerjaan Pelipack melalui dokumentasi proyek kemasan yang telah kami produksi.",
   primaryCta: { label: "Jelajahi Portfolio", href: "#brand" },
   secondaryCta: { label: "Konsultasikan kebutuhan Anda", href: contact.whatsappHref },
-  mainImage: { src: "", alt: "Gambar hero portofolio" },
+  mainImage: { src: "/portfolio/3.avif", alt: "Gambar hero portofolio" },
   mainBadge: "Soft Box · Corrugated · Hard Box",
   sampleBadge: "Contoh visual",
   sideImages: [
-    { label: "Soft Box", image: { src: "", alt: "Gambar contoh Soft Box" } },
-    { label: "Hard Box", image: { src: "", alt: "Gambar contoh Hard Box" } },
+    { label: "Soft Box", image: { src: "/portfolio/5.avif", alt: "Gambar contoh Soft Box" } },
+    { label: "Hard Box", image: { src: "/portfolio/4.avif", alt: "Gambar contoh Hard Box" } },
   ],
   documentationCard: { title: "Dokumentasi", caption: "hasil produksi per brand" },
 };
@@ -107,7 +107,13 @@ export const brands = [
 ].map(createPlaceholderBrand);
 
 export const portfolioCta = {
-  image: { src: "", alt: "Gambar latar: koleksi kemasan" },
+  image: { src: "/portfolio/6-1x1.avif", alt: "Gambar latar: koleksi kemasan" },
+  // Warna tepi gambar (atas ke bawah, tiap 10%) agar latar menyatu dengan gambar.
+  // Perbarui jika gambar diganti, atau hapus untuk memakai warna tema.
+  backdrop: {
+    left: ["#03213b", "#03213b", "#011e38", "#011e38", "#001d37", "#00172e", "#001021", "#001d37", "#001b36", "#01162e", "#00152b"],
+    right: ["#124572", "#0e3e6a", "#063054", "#042748", "#01203f", "#02213f", "#032a4f", "#053258", "#063664", "#084178", "#07447d"],
+  },
   title: [{ text: "Wujudkan Kebutuhan Kemasan" }, { text: "Anda", accent: "Bersama Kami." }],
   paragraphs: [
     "Setiap perusahaan memiliki kebutuhan kemasan dengan spesifikasi yang berbeda.",

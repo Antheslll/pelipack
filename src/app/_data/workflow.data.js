@@ -1,5 +1,5 @@
 export const workflow = {
-  image: { src: "", alt: "Gambar proses cetak di pabrik" },
+  image: { src: "/home/Clip_path_group_7.avif", alt: "Gambar proses cetak di pabrik" },
   imageCard: { title: "6 Tahap", caption: "Alur kerja produksi terstruktur" },
   eyebrow: "Alur Kerja Produksi",
   title: [

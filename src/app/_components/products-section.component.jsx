@@ -49,18 +49,7 @@ export function ProductsSection() {
                   ))}
                 </dl>
 
-                <Link
-                  href={product.href}
-                  className="group mt-[15px] flex items-center justify-between text-[15px] font-bold text-brand"
-                >
-                  <span>
-                    {productsSection.linkLabel}
-                    <span className="sr-only"> {product.name}</span>
-                  </span>
-                  <span className="flex size-11 items-center justify-center rounded-full bg-brand-tint transition-colors group-hover:bg-brand group-hover:text-white">
-                    <Icon name="arrow-right" className="size-[18px]" />
-                  </span>
-                </Link>
+              
               </div>
             </li>
           ))}

@@ -1,6 +1,5 @@
 import { hero } from "../_data/hero.data";
 import { Icon } from "@/components/icon.component";
-import { ImagePlaceholder } from "@/components/image-placeholder.component";
 
 /** Tiga kartu ringkasan di bagian bawah hero. */
 export function HeroHighlights() {
@@ -57,9 +56,7 @@ export function HeroHighlights() {
           <p className="mt-3 max-w-[190px] text-sm leading-[22px] text-copy">
             {processCard.description}
           </p>
-          <div className="relative h-16 w-[136px] shrink-0 overflow-hidden rounded-lg">
-            <ImagePlaceholder image={processCard.image} sizes="136px" isLabelHidden />
-          </div>
+          
         </div>
       </article>
     </div>

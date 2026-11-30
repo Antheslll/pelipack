@@ -30,8 +30,8 @@ export function AboutHero() {
         </div>
       </div>
 
-      <div className="relative mt-10 h-[420px] max-lg:mb-16 sm:h-[520px] lg:absolute lg:right-0 lg:top-[41px] lg:mt-0 lg:h-[640px] lg:w-1/2">
-        <div className="relative h-full overflow-hidden lg:rounded-l-3xl">
+      <div className="relative mt-10 h-[420px] max-lg:mb-16 sm:h-[520px] lg:absolute lg:left-1/2 lg:top-[41px] lg:mt-0 lg:h-[640px] lg:w-1/2 lg:max-w-[720px]">
+        <div className="relative h-full overflow-hidden lg:rounded-l-3xl min-[1441px]:rounded-r-3xl">
           <ImagePlaceholder image={aboutHero.image} sizes="(min-width: 1024px) 50vw, 100vw" isPriority />
         </div>
         <p className="absolute right-4 top-[30px] flex min-h-11 items-center gap-3 rounded-full bg-white/95 pl-4 pr-7 text-sm font-bold lg:right-[29px]">

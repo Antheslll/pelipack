@@ -23,8 +23,9 @@ Component global ada di `src/components/`; data kontak, navigasi, dan footer di 
 - **`SectionHeader`**, **`Eyebrow`**, **`TitleLines`**: header section (eyebrow, judul per baris dengan aksen, paragraf dua kolom).
 - **`PageIntro`**: pembuka halaman dalam (breadcrumb, eyebrow, `h1`, deskripsi, `children`). Props `content {breadcrumb, eyebrow, title, description}` dan beberapa `*ClassName`.
 - **`FramedImage`**: gambar dengan blok bayangan dan garis aksen. Tinggi desktop lewat variabel CSS `--frame-height`.
-- **`ClosingCta`**: section ajakan di akhir halaman. Props `content {image, title, paragraphs, actions, footnote?, contacts?}`, `theme` (`navy`/`blue`), `isImageLeft`, `className`.
+- **`ClosingCta`**: section ajakan di akhir halaman. Props `content {image, title, paragraphs, actions, footnote?, contacts?}`, `theme` (`navy`/`blue`), `isImageLeft`, `className`. Untuk gambar di kanan, `content.backdrop {left, right}` (warna tepi gambar, 11 titik dari atas ke bawah) membuat latar menyatu dengan gambar persegi; perbarui jika gambar diganti. `isImageWide` untuk gambar latar melebar 3:2 di belakang teks (dipakai FAQ); warna latarnya ada di konstanta `WIDE_*`.
 - **`SiteHeader`**, **`SiteFooter`**: dirender di `src/app/layout.js`; jangan diulang di halaman. Menu aktif mengikuti pathname.
+- **`WhatsappFloatingButton`**: tombol WhatsApp mengambang di pojok kanan bawah, label muncul saat hover atau fokus keyboard. Dirender di `layout.js`; teks dan link di `floatingWhatsapp` (`site.data.js`).
 - **Hook, utility global:** belum ada.
 - **API client:** belum teridentifikasi (axios terpasang, belum ada instance).
 - **Validasi:** Zod, `src/app/contact/quotation.schema.js` (`quotationSchema`, batas file `MAX_FILE_SIZE_MB` dan `ACCEPTED_FILE_EXTENSIONS`). Error per field: `{ [namaField]: pesan }`.

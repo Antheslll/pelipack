@@ -30,19 +30,10 @@ export function CtaSection() {
           >
             {primaryCta.label}
           </ButtonLink>
-          <ButtonLink
-            href={secondaryCta.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            variant="outline-light"
-            className="min-h-[54px]"
-          >
-            {secondaryCta.label}
-          </ButtonLink>
         </div>
       </div>
 
-      <div className="relative mt-10 aspect-[16/10] lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:aspect-auto lg:w-[42%]">
+      <div className="relative mt-10 right-8 aspect-[16/10] lg:absolute lg:inset-y-0 lg:left-[min(calc(58%-40px),calc(50%+75px))] lg:right-auto lg:mt-0 lg:aspect-auto lg:w-[42%] lg:max-w-[605px] lg:mask-l-from-70% min-[1441px]:mask-r-from-85%">
         <ImagePlaceholder
           image={closingCta.image}
           tone="dark"

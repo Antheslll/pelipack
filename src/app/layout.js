@@ -2,6 +2,7 @@ import { Manrope } from "next/font/google";
 
 import { SiteFooter } from "@/components/site-footer.component";
 import { SiteHeader } from "@/components/site-header.component";
+import { WhatsappFloatingButton } from "@/components/whatsapp-floating-button.component";
 
 import "./globals.css";
 
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         {children}
         <SiteFooter />
+        <WhatsappFloatingButton />
       </body>
     </html>
   );

@@ -14,6 +14,11 @@ export const contact = {
   ],
 };
 
+export const floatingWhatsapp = {
+  label: "Konsultasi via WhatsApp",
+  href: contact.whatsappHref,
+};
+
 export const logo = {
   header: { src: "/logo-pelipack-hd.png", alt: "Logo Pelipack" },
   footer: { src: "/logo-pelipack-w-hd.png", alt: "Logo Pelipack (versi putih)" },
