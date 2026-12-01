@@ -4,11 +4,15 @@ import { TitleLines } from "@/components/title-lines.component";
 
 import { consultationPanel } from "../_data/contact-page.data";
 
+// Gradasi berakhir pada warna gelap yang sama dengan latar gambar, agar keduanya menyatu.
+const PANEL_CLASSES =
+  "bg-[#010713] bg-[radial-gradient(ellipse_420px_340px_at_100%_0%,#175a86,transparent),linear-gradient(to_bottom,#12334a_0%,#0b2541_34%,#031025_58%,#02091b_76%,#010713_100%)]";
+
 export function ConsultationPanel() {
   const { cta } = consultationPanel;
 
   return (
-    <aside className="overflow-hidden rounded-[20px] bg-navy bg-[radial-gradient(ellipse_420px_340px_at_100%_0%,#175a86,transparent)] text-white">
+    <aside className={`overflow-hidden rounded-[20px] text-white ${PANEL_CLASSES}`}>
       <div className="px-6 pt-[43px] sm:px-10">
         <div className="relative h-[30px] w-[116px]">
           <ImagePlaceholder
@@ -57,13 +61,16 @@ export function ConsultationPanel() {
         <p className="mt-1 text-[13px] leading-[22px] text-white/60">{consultationPanel.note}</p>
       </div>
 
-      <div className="relative mt-8 h-[330px]">
-        <ImagePlaceholder
-          image={consultationPanel.image}
-          tone="dark"
-          sizes="450px"
-          placeholderClassName="!bg-linear-to-b !from-transparent !to-[#04101f]"
-        />
+      {/* Area kosong di atas gambar dipotong agar fokus ke kemasan; tepinya dibuat transparan. */}
+      <div className="relative mt-2 aspect-[20/17] overflow-hidden mask-t-from-78% mask-x-from-88%">
+        <div className="absolute inset-0 origin-bottom scale-110 [&>img]:object-bottom">
+          <ImagePlaceholder
+            image={consultationPanel.image}
+            tone="dark"
+            sizes="(min-width: 1024px) 500px, 100vw"
+            placeholderClassName="!bg-none"
+          />
+        </div>
       </div>
     </aside>
   );

@@ -3,11 +3,13 @@
 import { useRef, useState } from "react";
 
 import { Icon } from "@/components/icon.component";
+import { IMAGE_TYPES } from "@/schemas/quotation.schema";
 
-import { ACCEPTED_FILE_EXTENSIONS } from "../quotation.schema";
 import { FieldError, FieldLabel, getErrorId } from "./form-field.component";
 
-const ACCEPT = ACCEPTED_FILE_EXTENSIONS.map((extension) => `.${extension}`).join(",");
+const ACCEPT = Object.entries(IMAGE_TYPES)
+  .flatMap(([type, extensions]) => [type, ...extensions.map((extension) => `.${extension}`)])
+  .join(",");
 
 export function FileDropzone({ name, label, content, file, error, onChange }) {
   const [isDragging, setIsDragging] = useState(false);
@@ -47,6 +49,7 @@ export function FileDropzone({ name, label, content, file, error, onChange }) {
         <span className="mt-2.5 max-w-full break-all text-[13px] font-bold text-copy">
           {file ? file.name : content.dropzoneLabel}
         </span>
+        <span className="mt-1 text-xs text-muted">{content.fileHint}</span>
         <input
           ref={inputRef}
           id={name}

@@ -1,7 +1,7 @@
 import { contact, logo } from "@/data/site.data";
 
-const fullAddress =
-  "Jl. SMPN No.19, Belimbing, Kec. Kosambi, Kabupaten Tangerang, Banten 15214";
+// ID tempat (CID) profil Google Maps "pelipack.id".
+const GOOGLE_MAPS_PLACE_ID = "2281174370430984253";
 
 const openingMessage =
   "Halo Pelipack, saya ingin berkonsultasi mengenai kebutuhan produksi kemasan untuk perusahaan saya.";
@@ -17,7 +17,7 @@ export const contactHero = {
     "Sampaikan kebutuhan kemasan, spesifikasi produk, dan rencana produksi perusahaan Anda kepada tim Pelipack. Kami siap membantu mendiskusikan solusi yang sesuai dengan kebutuhan Anda.",
   primaryCta: { label: "Isi Form Penawaran", href: "#form" },
   whatsappCta: { label: "Konsultasi via WhatsApp", href: whatsappWithMessage },
-  image: { src: "", alt: "Gambar hero hubungi kami" },
+  image: { src: "/contact/33_ct-hero.avif", alt: "Gambar hero hubungi kami" },
 };
 
 export const contactInfoSection = {
@@ -65,8 +65,8 @@ export const contactCards = [
 ];
 
 export const locationMap = {
-  // Isi dengan URL embed Google Maps untuk menampilkan peta asli.
-  embedUrl: "",
+  // Embed tanpa API key ke profil Google Maps pelipack.id. Kosongkan untuk menampilkan ilustrasi.
+  embedUrl: `https://www.google.com/maps?cid=${GOOGLE_MAPS_PLACE_ID}&z=16&hl=id&output=embed`,
   embedTitle: "Peta lokasi Pelipack",
   placeholderLabel: "Area embed Google Maps",
   logo: logo.header,
@@ -76,7 +76,7 @@ export const locationMap = {
   ],
   link: {
     label: "Buka di Google Maps",
-    href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress)}`,
+    href: `https://www.google.com/maps?cid=${GOOGLE_MAPS_PLACE_ID}`,
   },
 };
 
@@ -123,46 +123,36 @@ export const quotationFormContent = {
   },
   optionalLabel: "(Opsional)",
   dropzoneLabel: "Seret file atau klik untuk unggah",
+  fileHint: "JPG, PNG, atau WEBP. Maksimal 5 MB.",
   removeFileLabel: "Hapus file",
   consent:
     "Saya menyetujui penggunaan data yang saya kirimkan untuk keperluan tindak lanjut permintaan penawaran oleh tim Pelipack.",
   submitLabel: "Kirim Permintaan Penawaran",
   submittingLabel: "Mengirim…",
   invalidMessage: "Periksa kembali isian yang ditandai.",
+  // Pesan untuk setiap kode error dari API (lihat post-quotation-request-service).
+  errorMessages: {
+    VALIDATION_ERROR: "Periksa kembali isian yang ditandai.",
+    UNSUPPORTED_FILE: "File tidak bisa diproses. Unggah gambar JPG, PNG, atau WEBP.",
+    PAYLOAD_TOO_LARGE: "Ukuran file terlalu besar. Maksimal 5 MB per file.",
+    RATE_LIMITED: "Terlalu banyak percobaan. Coba lagi dalam beberapa menit.",
+    BAD_REQUEST: "Permintaan tidak dapat diproses. Muat ulang halaman lalu coba lagi.",
+    FORBIDDEN_ORIGIN: "Permintaan tidak dapat diproses. Muat ulang halaman lalu coba lagi.",
+    NETWORK_ERROR: "Koneksi terputus. Periksa internet Anda lalu coba lagi.",
+    MAIL_SEND_FAILED:
+      "Permintaan belum terkirim. Silakan coba lagi atau hubungi kami melalui WhatsApp.",
+    MAIL_NOT_CONFIGURED:
+      "Permintaan belum terkirim. Silakan hubungi kami melalui WhatsApp atau email.",
+    INTERNAL_ERROR:
+      "Permintaan belum terkirim. Silakan coba lagi atau hubungi kami melalui WhatsApp.",
+  },
+  honeypotLabel: "Website (kosongkan)",
   success: {
     title: "Terima kasih telah menghubungi Pelipack.",
     description:
       "Permintaan Anda telah diterima. Tim kami akan meninjau informasi yang disampaikan dan menghubungi Anda untuk pembahasan lebih lanjut.",
   },
 };
-
-export const packagingTypeOptions = [
-  { value: "soft-box", label: "Soft Box" },
-  { value: "corrugated-box", label: "Corrugated Box" },
-  { value: "hard-box", label: "Hard Box" },
-  { value: "undecided", label: "Belum Menentukan" },
-];
-
-export const materialOptions = [
-  "Duplex",
-  "Art Carton / Art Paper",
-  "Ivory",
-  "Corrugated",
-  "Mika",
-  "Kertas Samson",
-  "Karton Kraft",
-  "Sticker",
-  "Belum Menentukan",
-];
-
-export const finishingOptions = [
-  "Matte / Doff Lamination",
-  "Glossy Lamination",
-  "Emboss",
-  "Hot Foil / Poly",
-  "Spot UV",
-  "Belum Menentukan",
-];
 
 export const consultationPanel = {
   logo: logo.footer,
@@ -178,5 +168,5 @@ export const consultationPanel = {
   phoneLabel: contact.phoneLabel,
   phoneHref: contact.phoneHref,
   note: "Tim Pelipack siap membantu Anda mendiskusikan kebutuhan kemasan berdasarkan informasi awal yang disampaikan.",
-  image: { src: "", alt: "Gambar contoh kemasan" },
+  image: { src: "/contact/34_ct-wa.avif", alt: "Gambar contoh kemasan" },
 };

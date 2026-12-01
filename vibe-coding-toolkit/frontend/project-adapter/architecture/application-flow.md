@@ -1,19 +1,19 @@
 # Application Flow — Frontend
 
-**Status:** ada satu form (permintaan penawaran). Belum ada API, auth, atau state lintas halaman. Sumber data, kontrak API, dan mekanisme auth: belum ditentukan.
+**Status:** ada satu form (permintaan penawaran) dengan satu API internal. Belum ada auth atau state lintas halaman.
 
-Alur standar saat sudah dibutuhkan: `Page → Component → Hook → Action → Service → API client → Backend`.
+Alur standar: `Page → Component → Hook → Service → API client → Backend`.
 
 ## Permintaan Penawaran (`/contact#form`)
 
-`QuotationForm → useQuotationForm → submitQuotationRequest → (service belum ada)`
+`QuotationForm → useQuotationForm → postQuotationRequest → apiClient → POST /api/quotation-requests`
 
-- **Validasi:** `quotationSchema.safeParse` saat submit. Error tampil per field dan fokus pindah ke field tidak valid pertama. Nomor WhatsApp dinormalisasi ke `+62…`, jumlah menjadi angka, koma desimal menjadi titik. Batas panjang, tipe, dan ukuran file adalah asumsi frontend dan harus diselaraskan dengan backend.
-- **Pengiriman:** belum tersambung; data tidak dikirim ke mana pun.
-  - Development: action mengembalikan sukses untuk menampilkan state sukses sesuai desain.
-  - Production: action mengembalikan gagal dengan pesan bahwa data belum terkirim; isian tidak dihapus.
-- **Saat backend siap:** buat `_services/post-quotation-request-service.js` (`FormData` karena ada file), panggil dari action, hapus simulasi.
+- **Validasi:** `createQuotationSchema` (`src/schemas/quotation.schema.js`, dipakai juga oleh server). Error per field, fokus ke field tidak valid pertama.
+- **Upload:** JPG, PNG, WEBP; maksimal 5 MB per file. Dikirim sebagai `FormData` bersama honeypot `website`.
+- **Service:** menormalisasi hasil menjadi `{ isOk, code, fields }`; kegagalan tanpa response menjadi `NETWORK_ERROR`.
+- **Hook:** pesan per kode ada di `quotationFormContent.errorMessages`. Saat gagal isian dipertahankan; saat sukses form dikosongkan. Submit ganda dicegah dengan ref.
 - **Persetujuan data:** checkbox tidak tercentang secara default.
+- Kontrak API: lihat `vibe-coding-toolkit/backend/project-adapter/architecture/application-flow.md`.
 
 Panduan untuk alur berikutnya:
 
