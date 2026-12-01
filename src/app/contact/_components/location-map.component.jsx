@@ -63,7 +63,7 @@ export function LocationMap() {
         <MapIllustration />
       )}
 
-      <div className="absolute left-4 right-4 top-4 min-h-[150px] rounded-[14px] bg-white px-6 py-5 sm:left-7 sm:right-auto sm:top-7 sm:w-[360px]">
+      <div className="absolute left-1.5 right-1.5 top-1.5 min-h-[150px] rounded-[14px] bg-white px-6 py-5 shadow-float sm:left-1.5 sm:right-auto sm:top-1.5 sm:w-[360px]">
         <div className="relative h-[30px] w-[100px]">
           <ImagePlaceholder
             image={locationMap.logo}

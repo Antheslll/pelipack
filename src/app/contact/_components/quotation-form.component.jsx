@@ -2,15 +2,14 @@
 
 import { Eyebrow } from "@/components/eyebrow.component";
 import { Icon } from "@/components/icon.component";
-
 import {
   finishingOptions,
   materialOptions,
   packagingTypeOptions,
-  quotationFormContent as content,
-} from "../_data/contact-page.data";
-import { useQuotationForm } from "../_hooks/use-quotation-form.hook";
-import { getTodayValue } from "../quotation.schema";
+} from "@/data/quotation-options.data";
+
+import { quotationFormContent as content } from "../_data/contact-page.data";
+import { getTodayValue, useQuotationForm } from "../_hooks/use-quotation-form.hook";
 import { FileDropzone } from "./file-dropzone.component";
 import {
   CONTROL_CLASSES,
@@ -39,8 +38,18 @@ function FormGroup({ group, children, className = "mt-[39px]" }) {
 }
 
 export function QuotationForm() {
-  const { values, errors, status, statusMessage, handleChange, handleSubmit } = useQuotationForm({
+  const {
+    values,
+    errors,
+    status,
+    statusMessage,
+    honeypot,
+    setHoneypot,
+    handleChange,
+    handleSubmit,
+  } = useQuotationForm({
     invalidMessage: content.invalidMessage,
+    errorMessages: content.errorMessages,
   });
   const { fields, groups } = content;
   const isSubmitting = status === "submitting";
@@ -90,6 +99,21 @@ export function QuotationForm() {
         </p>
 
         <form noValidate onSubmit={handleSubmit}>
+          {/* Honeypot anti-bot: tidak terlihat dan tidak bisa difokus oleh pengunjung. */}
+          <div aria-hidden="true" className="absolute -left-[10000px] size-px overflow-hidden">
+            <label>
+              {content.honeypotLabel}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                value={honeypot}
+                onChange={(event) => setHoneypot(event.target.value)}
+              />
+            </label>
+          </div>
+
           <FormGroup group={groups.contact} className="mt-[31px]">
             {renderTextField("fullName", { isRequired: true, autoComplete: "name" })}
             {renderTextField("companyName", { isRequired: true, autoComplete: "organization" })}

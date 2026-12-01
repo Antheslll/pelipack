@@ -33,7 +33,7 @@ src/app/<feature>/
 └── page.js
 ```
 
-Alur: `Component → Hook → Action → Service → API`. Store: state saja, diperbarui hook atau action, tidak memanggil API. Folder dibuat hanya saat dibutuhkan. Import lintas area memakai alias `@/`.
+Alur proyek ini: `Component → Hook → Service → API client` (keputusan user; normalisasi error di service). Layer Action hanya ditambahkan jika ada orkestrasi bisnis lintas service. Schema yang dipakai frontend dan backend ada di `src/schemas/`. Store: state saja, diperbarui hook atau action, tidak memanggil API. Folder dibuat hanya saat dibutuhkan. Import lintas area memakai alias `@/`.
 
 ## 3. Naming
 

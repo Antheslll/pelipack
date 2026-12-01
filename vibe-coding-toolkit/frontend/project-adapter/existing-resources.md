@@ -27,8 +27,8 @@ Component global ada di `src/components/`; data kontak, navigasi, dan footer di 
 - **`SiteHeader`**, **`SiteFooter`**: dirender di `src/app/layout.js`; jangan diulang di halaman. Menu aktif mengikuti pathname.
 - **`WhatsappFloatingButton`**: tombol WhatsApp mengambang di pojok kanan bawah, label muncul saat hover atau fokus keyboard. Dirender di `layout.js`; teks dan link di `floatingWhatsapp` (`site.data.js`).
 - **Hook, utility global:** belum ada.
-- **API client:** belum teridentifikasi (axios terpasang, belum ada instance).
-- **Validasi:** Zod, `src/app/contact/quotation.schema.js` (`quotationSchema`, batas file `MAX_FILE_SIZE_MB` dan `ACCEPTED_FILE_EXTENSIONS`). Error per field: `{ [namaField]: pesan }`.
+- **API client:** `apiClient` (`src/services/api-client.js`): axios, `baseURL` `/api`, timeout 60 detik.
+- **Validasi:** `src/schemas/quotation.schema.js`: `createQuotationSchema({ minTargetDate })`, `getFieldErrors(issues)`, `IMAGE_TYPES`, `MAX_FILE_SIZE_MB`, `MAX_TOTAL_FILE_SIZE_BYTES`, `FILE_FIELDS`. Error per field: `{ [namaField]: pesan }`.
 - **Token desain** (`@theme` di `src/app/globals.css`): `--font-sans` (Manrope); warna `brand`, `brand-strong`, `brand-light`, `brand-tint`, `ink`, `copy`, `muted`, `surface`, `line`, `border`, `navy`, `navy-soft`, `night`; `--shadow-float`. Utility `container-page` (konten 1200px) dan `scrollbar-none`. Hanya tema terang.
 - **Aset:** logo (`public/logo-pelipack-hd.png`, `logo-pelipack-w-hd.png`) dan gambar home di `public/hero-section/`, `public/about-us-section/`. `file.svg`, `globe.svg`, `window.svg`, dan `src/app/favicon.ico` bawaan starter.
 

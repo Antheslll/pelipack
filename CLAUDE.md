@@ -1,9 +1,9 @@
-# pelipack — Frontend
+# pelipack
 
-Next.js 16 (App Router), React 19, JavaScript, Tailwind CSS 4, npm. Status: halaman `/`, `/about`, `/products`, `/portfolio`, `/faq`, dan `/contact` sudah diimplementasikan dari desain user (sebagian gambar masih placeholder; form penawaran belum tersambung ke backend). Tujuan produk belum ditentukan secara formal. Backend dan database di luar scope.
+Next.js 16 (App Router), React 19, JavaScript, Tailwind CSS 4, npm. Halaman `/`, `/about`, `/products`, `/portfolio`, `/faq`, `/contact`. Backend: satu Route Handler (`POST /api/quotation-requests`) yang mengirim form penawaran ke Gmail via SMTP. Tanpa database. Tujuan produk belum ditentukan secara formal.
 
-- Toolkit (jangan diubah): `vibe-coding-toolkit/frontend/global-toolkit/`
-- Adapter aktif: `vibe-coding-toolkit/frontend/project-adapter/`
+- Toolkit (jangan diubah): `vibe-coding-toolkit/{frontend,backend}/global-toolkit/`
+- Adapter aktif: `vibe-coding-toolkit/{frontend,backend}/project-adapter/`
 - Project Brief: tidak ada.
 
 ## Batasan Mutlak
@@ -40,6 +40,19 @@ Prioritas konflik: batasan mutlak dan instruksi user → Project Brief → sourc
 | Dependency | `vibe-coding-toolkit/frontend/global-toolkit/rules/general-rules.md`, `vibe-coding-toolkit/frontend/global-toolkit/rules/security-rules.md`, `vibe-coding-toolkit/frontend/project-adapter/technology-stack.md` |
 | Deployment, konfigurasi | `vibe-coding-toolkit/frontend/global-toolkit/rules/general-rules.md`, `vibe-coding-toolkit/frontend/global-toolkit/rules/security-rules.md`, `vibe-coding-toolkit/frontend/project-adapter/technology-stack.md` |
 
+## Peta Task Backend (`src/app/api/`, `src/server/`)
+
+Prefiks: `vibe-coding-toolkit/backend/`.
+
+| Task | Dokumen |
+| --- | --- |
+| Endpoint, fitur | `global-toolkit/rules/general-rules.md`, `global-toolkit/standards/code-quality.md`, `project-adapter/architecture/folder-structure.md`, `project-adapter/coding-conventions.md`, `project-adapter/existing-resources.md` |
+| Upload, data sensitif, SMTP, keamanan | `global-toolkit/rules/security-rules.md`, `global-toolkit/standards/validation.md`, `project-adapter/architecture/application-flow.md` |
+| Debugging | `global-toolkit/standards/error-handling.md`, `project-adapter/architecture/application-flow.md` |
+| Testing | `global-toolkit/standards/testing-standards.md` |
+| Database (belum ada) | `global-toolkit/rules/database-safety.md` |
+| Dependency, deployment | `global-toolkit/rules/general-rules.md`, `project-adapter/technology-stack.md` |
+
 ## Cara Kerja per Workstream
 
 Detail: `vibe-coding-toolkit/frontend/global-toolkit/coding-skills/CODING-SKILL.md`.
@@ -62,4 +75,4 @@ Jangan ubah kebutuhan atau arsitektur penting tanpa persetujuan.
 | `npm run build` | production build |
 | `npm run start` | jalankan hasil build |
 
-Belum ada script test. `npm run gen:*` (plop) opsional dan hasilnya belum sesuai konvensi; baca `vibe-coding-toolkit/frontend/project-adapter/existing-resources.md` sebelum memakainya.
+Env server (SMTP, `APP_ORIGIN`) diisi user di `.env.local`; contoh di `.env.example`. Belum ada script test. `npm run gen:*` (plop) opsional dan hasilnya belum sesuai konvensi; baca `vibe-coding-toolkit/frontend/project-adapter/existing-resources.md` sebelum memakainya.

@@ -7,9 +7,12 @@ src/app/                        App Router: layout.js (header dan footer), page.
 src/app/_components/            component milik halaman home (`/`)
 src/app/_data/                  konten, link, dan path gambar halaman home
 src/app/about|products|portfolio|faq/   feature: page.js, _components/, _data/
-src/app/contact/                feature: page.js, _components/, _data/, _hooks/, _actions/, quotation.schema.js
+src/app/contact/                feature: page.js, _components/, _data/, _hooks/, _services/
+src/app/api/, src/server/       backend (lihat adapter backend)
+src/schemas/                    schema Zod bersama frontend dan backend
+src/services/                   API client (api-client.js)
 src/components/                 component yang dipakai ≥2 feature
-src/data/                       data global (site.data.js: kontak, navigasi, footer)
+src/data/                       data global (site.data.js, quotation-options.data.js)
 public/                         aset statis: logo, gambar home, dan SVG bawaan starter yang tidak dipakai
 vibe-coding-toolkit/frontend/   global-toolkit (jangan diubah) dan project-adapter
 .claude/                        permission Claude Code

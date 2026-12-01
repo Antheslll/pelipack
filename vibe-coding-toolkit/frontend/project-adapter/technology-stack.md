@@ -10,8 +10,8 @@ Versi = yang terpasang menurut lockfile.
 | Bahasa          | JavaScript (ESM)                          | existing         | alias `@/*` → `src/*` |
 | Styling         | Tailwind CSS 4.2.1                        | existing         | via `@tailwindcss/postcss`; token di `@theme` pada `src/app/globals.css` |
 | Font            | Manrope (`next/font/google`)              | desain           | build butuh akses ke Google Fonts jika belum ter-cache |
-| HTTP            | axios 1.21.1                              | existing         | terpasang, belum dipakai |
-| Validasi        | Zod 4.6.7                                 | ditambahkan      | dipakai di `src/app/contact/quotation.schema.js` |
+| HTTP            | axios 1.21.1                              | existing         | satu instance di `src/services/api-client.js` |
+| Validasi        | Zod 4.6.7                                 | ditambahkan      | `src/schemas/quotation.schema.js` |
 | State           | `useState` lokal                          | existing         | Zustand belum terpasang |
 | Lint            | ESLint 9.39.3, `eslint-config-next` 16.4.6 | existing        | `core-web-vitals`; jaga versi config selaras dengan Next.js |
 | Generator       | plop 4.0.5                                | existing         | opsional, lihat `existing-resources.md` |
