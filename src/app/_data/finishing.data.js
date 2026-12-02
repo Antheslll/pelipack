@@ -9,7 +9,7 @@ export const finishingSection = {
     "Kualitas akhir kemasan ditentukan oleh berbagai aspek, mulai dari proses pencetakan hingga tahap finishing. Setiap pilihan finishing memiliki karakteristik tampilan dan hasil akhir yang berbeda.",
     "Pelipack menyediakan beberapa alternatif finishing yang dapat dikonsultasikan dan disesuaikan dengan kebutuhan spesifikasi serta karakteristik kemasan.",
   ],
-  detailLink: { label: "Lihat detail hasil", href: "#" },
+  detailLink: { label: "Lihat detail hasil", href: "#to-finishing-appear" },
 };
 
 export const defaultFinishingId = "hot-foil";
@@ -24,6 +24,7 @@ export const finishings = [
     name: "Matte Lamination",
     description: "Memberikan lapisan pelindung dengan tampilan permukaan doff yang halus, sehingga menghasilkan kesan elegan dan tidak mengilap.",
     image: { src: "/home/Clip_path_group_3.avif", alt: "Gambar Matte Lamination" },
+    
   },
   {
     id: "glossy-lamination",

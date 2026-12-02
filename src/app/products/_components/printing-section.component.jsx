@@ -3,6 +3,7 @@ import { SectionHeader } from "@/components/section-header.component";
 
 import { printingSection } from "../_data/product-page.data";
 import { FinishingPicker } from "./finishing-picker.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function PrintingSection() {
   const { offset } = printingSection;
@@ -16,7 +17,7 @@ export function PrintingSection() {
         />
 
         <div className="mt-12 grid items-start gap-5 lg:mt-[69px] lg:grid-cols-[460fr_720fr]">
-          <article className="relative min-h-[420px] overflow-hidden rounded-[18px] lg:min-h-0 lg:self-stretch">
+          <MotionCard as="article" className="relative min-h-[420px] overflow-hidden rounded-[18px] lg:min-h-0 lg:self-stretch">
             <ImagePlaceholder image={offset.image} sizes="(min-width: 1024px) 460px, 100vw" />
             <div
               aria-hidden="true"
@@ -31,7 +32,7 @@ export function PrintingSection() {
                 {offset.description}
               </p>
             </div>
-          </article>
+          </MotionCard>
 
           <FinishingPicker />
         </div>

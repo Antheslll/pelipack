@@ -1,5 +1,6 @@
 import { hero } from "../_data/hero.data";
 import { Icon } from "@/components/icon.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 /** Tiga kartu ringkasan di bagian bawah hero. */
 export function HeroHighlights() {
@@ -8,7 +9,7 @@ export function HeroHighlights() {
 
   return (
     <div className="container-page relative z-10 mt-8 grid gap-5 md:grid-cols-2 lg:mt-10 lg:grid-cols-[300fr_400fr_460fr]">
-      <article className="relative min-h-[182px] rounded-[18px] bg-linear-to-tr from-navy from-45% to-[#165984] px-7 pb-3 pt-[30px] text-white">
+      <MotionCard as="article" index={0} className="relative min-h-[182px] rounded-[18px] bg-linear-to-tr from-navy from-45% to-[#165984] px-7 pb-3 pt-[30px] text-white">
         <Icon name="ruler" className="absolute right-7 top-7 size-6 text-brand-light" />
         <p className="text-sm font-bold text-brand-light">{specificationCard.number}</p>
         <h2 className="mt-3.5 text-3xl font-bold leading-9">{specificationCard.title}</h2>
@@ -17,9 +18,9 @@ export function HeroHighlights() {
           <span aria-hidden="true" className="mt-1.5 size-1.5 shrink-0 rounded-full bg-brand-light" />
           {specificationCard.description}
         </p>
-      </article>
+      </MotionCard>
 
-      <article className="relative min-h-[182px] rounded-[18px] bg-white px-7 pb-[22px] pt-[30px] shadow-float">
+      <MotionCard as="article" index={1} className="relative min-h-[182px] rounded-[18px] bg-white px-7 pb-[22px] pt-[30px] shadow-float">
         <Icon name="layers" className="absolute right-7 top-7 size-6 text-brand" />
         <p className="text-sm font-bold text-brand">{materialCard.number}</p>
         <h2 className="mt-2 text-xl font-bold leading-7">{materialCard.title}</h2>
@@ -34,9 +35,9 @@ export function HeroHighlights() {
             </li>
           ))}
         </ul>
-      </article>
+      </MotionCard>
 
-      <article className="min-h-[182px] rounded-[18px] bg-white px-7 pb-[22px] pt-[30px] shadow-float md:col-span-2 lg:col-span-1">
+      <MotionCard as="article" index={2} className="min-h-[182px] rounded-[18px] bg-white px-7 pb-[22px] pt-[30px] shadow-float md:col-span-2 lg:col-span-1">
         <div className="flex items-center gap-5">
           <p className="text-sm font-bold text-brand">{processCard.number}</p>
           <h2 className="text-[13px] font-bold">{processCard.title}</h2>
@@ -58,7 +59,7 @@ export function HeroHighlights() {
           </p>
           
         </div>
-      </article>
+      </MotionCard>
     </div>
   );
 }

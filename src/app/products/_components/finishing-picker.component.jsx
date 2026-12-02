@@ -18,7 +18,7 @@ export function FinishingPicker() {
       <div
         role="group"
         aria-label={printingSection.finishingLabel}
-        className="mt-3 grid gap-1 rounded-[10px] bg-white p-1.5 sm:grid-cols-3"
+        className="hidden mt-3 md:grid gap-1 rounded-[10px] bg-white p-1.5 sm:grid-cols-3"
       >
         {productFinishings.map((finishing) => {
           const isActive = finishing.id === activeId;

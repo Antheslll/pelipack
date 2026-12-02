@@ -13,6 +13,7 @@ import {
 } from "../_data/portfolio-page.data";
 import { BrandCard } from "./brand-card.component";
 import { BrandDetail } from "./brand-detail.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 const DETAIL_ID = "brand-detail";
 
@@ -57,7 +58,7 @@ export function BrandGallery() {
             );
           })}
         </div>
-        <p className="flex items-center gap-2.5 pr-2.5 text-sm text-copy">
+        <p className="flex items-center gap-2.5 pr-2.5 text-sm text-copy max-md:hidden">
           <Icon name="info" className="size-[18px] text-muted" />
           {brandSection.hint}
         </p>
@@ -69,7 +70,8 @@ export function BrandGallery() {
 
           return (
             <Fragment key={brand.id}>
-              <li
+              <MotionCard as="li" index={index}
+                isHoverable={false}
                 className="relative order-(--card-order)"
                 style={{ "--card-order": index * 2 }}
               >
@@ -82,13 +84,13 @@ export function BrandGallery() {
                 {isSelected && (
                   <span
                     aria-hidden="true"
-                    className="absolute left-1/2 top-[calc(100%+10px)] -translate-x-1/2 border-x-[11px] border-t-[11px] border-x-transparent border-t-white drop-shadow-sm"
+                    className="absolute left-1/2 top-[calc(100%+10px)] -translate-x-1/2 border-x-[11px] max-md:hidden border-t-[11px] border-x-transparent border-t-white drop-shadow-sm"
                   />
                 )}
-              </li>
+              </MotionCard>
               {isSelected && (
                 <li
-                  className="order-(--order-sm) col-span-full pt-2 lg:order-(--order-lg)"
+                  className="order-(--order-sm) col-span-full pt-2 max-md:hidden lg:order-(--order-lg)"
                   style={{
                     "--order-sm": getDetailOrder(index, 2),
                     "--order-lg": getDetailOrder(index, 4),

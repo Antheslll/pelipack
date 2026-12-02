@@ -4,6 +4,7 @@ import { products, productsSection } from "../_data/products.data";
 import { Icon } from "@/components/icon.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { SectionHeader } from "@/components/section-header.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function ProductsSection() {
   const detailRows = [
@@ -17,8 +18,8 @@ export function ProductsSection() {
         <SectionHeader content={productsSection} bodyClassName="xl:mt-3.5" />
 
         <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-[72px] lg:grid-cols-3">
-          {products.map((product) => (
-            <li key={product.name} className="flex flex-col rounded-[18px] bg-white p-3">
+          {products.map((product, index) => (
+            <MotionCard as="li" index={index} key={product.name} className="flex flex-col rounded-[18px] bg-white p-3">
               <div className="relative aspect-[362/250] overflow-hidden rounded-xl">
                 <ImagePlaceholder image={product.image} sizes="(min-width: 1024px) 362px, 100vw" />
                 <span className="absolute left-4 top-4 flex h-7 min-w-[46px] items-center justify-center rounded-full bg-white text-xs font-bold text-brand">
@@ -51,7 +52,7 @@ export function ProductsSection() {
 
               
               </div>
-            </li>
+            </MotionCard>
           ))}
         </ul>
       </div>

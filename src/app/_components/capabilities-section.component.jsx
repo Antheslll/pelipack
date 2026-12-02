@@ -2,6 +2,7 @@ import { capabilities, capabilitiesSection, capabilityStats } from "../_data/cap
 import { Icon } from "@/components/icon.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { SectionHeader } from "@/components/section-header.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function CapabilitiesSection() {
   const { overlay, note } = capabilitiesSection;
@@ -16,7 +17,7 @@ export function CapabilitiesSection() {
             const isFeatured = index === 0;
 
             return (
-              <li
+              <MotionCard as="li" index={index}
                 key={capability.label}
                 className={`relative overflow-hidden rounded-2xl ${isFeatured ? "row-span-2 sm:col-span-2 lg:col-span-1" : ""}`}
               >
@@ -42,7 +43,7 @@ export function CapabilitiesSection() {
                     </a>
                   </div>
                 )}
-              </li>
+              </MotionCard>
             );
           })}
         </ul>

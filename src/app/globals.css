@@ -35,6 +35,20 @@ body {
   }
 }
 
+/* Lenis: scroll dihaluskan lewat JavaScript, jadi scroll-behavior native dimatikan. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
 /* Lebar konten 1200px pada desain 1440px. */
 @utility container-page {
   width: 100%;

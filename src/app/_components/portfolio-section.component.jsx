@@ -2,6 +2,7 @@ import { portfolioItems, portfolioSection } from "../_data/portfolio.data";
 import { ButtonLink } from "@/components/button-link.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { SectionHeader } from "@/components/section-header.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function PortfolioSection() {
   const { cta, imageBadge } = portfolioSection;
@@ -17,7 +18,7 @@ export function PortfolioSection() {
 
         <ul className="mt-12 grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:mt-[52px] lg:grid-cols-[590fr_285fr_285fr]">
           {portfolioItems.map((item, index) => (
-            <li key={item.name} className={index === 0 ? "sm:col-span-2 lg:col-span-1" : ""}>
+            <MotionCard as="li" index={index} key={item.name} className={index === 0 ? "sm:col-span-2 lg:col-span-1" : ""}>
               <div
                 className={`relative overflow-hidden rounded-[18px] lg:h-[470px] ${index === 0 ? "aspect-[4/3] lg:aspect-auto" : "aspect-[285/400] lg:aspect-auto"}`}
               >
@@ -40,7 +41,7 @@ export function PortfolioSection() {
                   </li>
                 ))}
               </ul>
-            </li>
+            </MotionCard>
           ))}
         </ul>
       </div>

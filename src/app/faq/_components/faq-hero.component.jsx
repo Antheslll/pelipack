@@ -26,7 +26,7 @@ export function FaqHero() {
                 <a
                   key={category.id}
                   href={`#${category.id}`}
-                  className="flex h-[38px] items-center gap-2.5 whitespace-nowrap rounded-full bg-white px-[15px] text-[13.5px] font-bold hover:text-brand"
+                  className="hidden md:flex h-[38px] items-center gap-2.5 whitespace-nowrap rounded-full bg-white px-[15px] text-[13.5px] font-bold hover:text-brand"
                 >
                   <span className="text-xs text-brand">{category.number}</span>
                   {category.shortName}

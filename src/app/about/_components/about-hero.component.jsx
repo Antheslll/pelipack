@@ -9,7 +9,7 @@ export function AboutHero() {
 
   return (
     <section className="relative lg:min-h-[780px]">
-      <div className="container-page pt-10 lg:pt-[82px]">
+      <div className="container-page pt-10 md:max-lg:relative md:max-lg:z-10 md:max-lg:pb-60 lg:pt-[82px]">
         <div className="lg:w-1/2">
           <PageIntro
             content={aboutHero}
@@ -30,15 +30,20 @@ export function AboutHero() {
         </div>
       </div>
 
-      <div className="relative mt-10 h-[420px] max-lg:mb-16 sm:h-[520px] lg:absolute lg:left-1/2 lg:top-[41px] lg:mt-0 lg:h-[640px] lg:w-1/2 lg:max-w-[720px]">
+      {/* Di tablet gambar menjadi latar teks hero; di ukuran lain letaknya tidak berubah. */}
+      <div className="relative mt-10 h-[420px] max-lg:mb-16 sm:h-[520px] md:max-lg:absolute md:max-lg:inset-0 md:max-lg:mb-0 md:max-lg:mt-0 md:max-lg:!h-auto lg:absolute lg:left-1/2 lg:top-[41px] lg:mt-0 lg:h-[640px] lg:w-1/2 lg:max-w-[720px]">
         <div className="relative h-full overflow-hidden lg:rounded-l-3xl min-[1441px]:rounded-r-3xl">
           <ImagePlaceholder image={aboutHero.image} sizes="(min-width: 1024px) 50vw, 100vw" isPriority />
         </div>
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-white from-30% via-white/80 via-65% to-white/20 md:max-lg:block"
+        />
         <p className="absolute right-4 top-[30px] flex min-h-11 items-center gap-3 rounded-full bg-white/95 pl-4 pr-7 text-sm font-bold lg:right-[29px]">
           <Icon name="box" className="size-[18px] text-brand" />
           {aboutHero.badge}
         </p>
-        <div className="absolute -bottom-10 left-6 w-[260px] rounded-2xl bg-navy bg-linear-to-bl from-[#17608f] to-navy to-60% px-7 pb-[22px] pt-[30px] text-white lg:-left-20 lg:bottom-10">
+        <div className="absolute -bottom-10 left-6 w-[260px] md:max-lg:bottom-8 rounded-2xl bg-navy bg-linear-to-bl from-[#17608f] to-navy to-60% px-7 pb-[22px] pt-[30px] text-white lg:-left-20 lg:bottom-10">
           <p className="text-xs font-bold uppercase text-brand-light">{foundedCard.label}</p>
           <p className="mt-1 text-5xl font-bold leading-[60px]">{foundedCard.year}</p>
           <p className="mt-2 whitespace-nowrap border-t border-white/15 pt-3.5 text-[13px] text-white/75">

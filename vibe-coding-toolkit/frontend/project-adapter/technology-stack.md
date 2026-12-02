@@ -10,6 +10,7 @@ Versi = yang terpasang menurut lockfile.
 | Bahasa          | JavaScript (ESM)                          | existing         | alias `@/*` → `src/*` |
 | Styling         | Tailwind CSS 4.2.1                        | existing         | via `@tailwindcss/postcss`; token di `@theme` pada `src/app/globals.css` |
 | Font            | Manrope (`next/font/google`)              | desain           | build butuh akses ke Google Fonts jika belum ter-cache |
+| Animasi         | GSAP 3.15.1 + ScrollTrigger, Motion 14.14.0, Lenis 1.3.30 | ditambahkan | GSAP: judul muncul saat discroll; Motion: animasi masuk dan hover kartu; Lenis: smooth scroll. Semua client-side, lihat `existing-resources.md` |
 | HTTP            | axios 1.21.1                              | existing         | satu instance di `src/services/api-client.js` |
 | Validasi        | Zod 4.6.7                                 | ditambahkan      | `src/schemas/quotation.schema.js` |
 | State           | `useState` lokal                          | existing         | Zustand belum terpasang |

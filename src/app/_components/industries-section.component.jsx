@@ -2,6 +2,7 @@ import { industries, industriesSection } from "../_data/industries.data";
 import { Icon } from "@/components/icon.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { SectionHeader } from "@/components/section-header.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function IndustriesSection() {
   return (
@@ -14,7 +15,7 @@ export function IndustriesSection() {
             const isFeatured = index === 0;
 
             return (
-              <li
+              <MotionCard as="li" index={index}
                 key={industry.name}
                 className={`group/card relative isolate overflow-hidden rounded-2xl ${isFeatured ? "sm:col-span-2 lg:col-span-1 lg:row-span-2" : ""}`}
               >
@@ -50,7 +51,7 @@ export function IndustriesSection() {
                     <Icon name="arrow-up-right" className="size-[18px]" />
                   </span>
                 </a>
-              </li>
+              </MotionCard>
             );
           })}
         </ul>

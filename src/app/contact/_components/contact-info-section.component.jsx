@@ -3,6 +3,7 @@ import { SectionHeader } from "@/components/section-header.component";
 
 import { contactCards, contactInfoSection } from "../_data/contact-page.data";
 import { LocationMap } from "./location-map.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function ContactInfoSection() {
   return (
@@ -10,8 +11,8 @@ export function ContactInfoSection() {
       <div className="container-page">
         <SectionHeader content={contactInfoSection} />
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-[43px] lg:grid-cols-4">
-          {contactCards.map((card) => (
-            <li
+          {contactCards.map((card, index) => (
+            <MotionCard as="li" index={index}
               key={card.number}
               className="relative rounded-[18px] lg:min-h-[300px] bg-white px-6 pb-5 pt-6 lg:px-4 xl:px-6"
             >
@@ -38,7 +39,7 @@ export function ContactInfoSection() {
                 )}
               </div>
               <p className="mt-[18px] text-[13.5px] leading-[21.5px] text-copy">{card.description}</p>
-            </li>
+            </MotionCard>
           ))}
         </ul>
         <LocationMap />

@@ -67,7 +67,7 @@ export function FinishingShowcase() {
       </ul>
 
       <div>
-        <div className="relative aspect-[720/420] overflow-hidden rounded-2xl">
+        <div id="to-finishing-appear" className="relative aspect-[720/420] overflow-hidden rounded-2xl">
           <ImagePlaceholder
             image={activeFinishing.image}
             tone="dark"
