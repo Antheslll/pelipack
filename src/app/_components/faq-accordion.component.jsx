@@ -4,18 +4,19 @@ import { useState } from "react";
 
 import { faqs } from "../_data/faq.data";
 import { Icon } from "@/components/icon.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function FaqAccordion() {
   const [openNumber, setOpenNumber] = useState(faqs[0].number);
 
   return (
     <ul className="space-y-3 lg:mt-1">
-      {faqs.map((faq) => {
+      {faqs.map((faq, index) => {
         const isOpen = faq.number === openNumber;
         const panelId = `faq-panel-${faq.number}`;
 
         return (
-          <li key={faq.number} className="rounded-2xl bg-white">
+          <MotionCard as="li" index={index} isHoverable={false} key={faq.number} className="rounded-2xl bg-white">
             <h3>
               <button
                 type="button"
@@ -40,7 +41,7 @@ export function FaqAccordion() {
             <div id={panelId} hidden={!isOpen} className="-mt-1.5 pb-[26px] pl-[62px] pr-5 sm:pl-[72px] sm:pr-20">
               <p className="text-[15px] leading-[25px] text-copy">{faq.answer}</p>
             </div>
-          </li>
+          </MotionCard>
         );
       })}
     </ul>

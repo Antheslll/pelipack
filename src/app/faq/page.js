@@ -5,6 +5,7 @@ import { FaqCategoryList } from "./_components/faq-category-list.component";
 import { FaqHero } from "./_components/faq-hero.component";
 import { FaqSidebar } from "./_components/faq-sidebar.component";
 import { faqCta, faqNote } from "./_data/faq-page.data";
+import ContactCard from "./_components/contact-card.component";
 
 export const metadata = {
   title: "FAQ — Pelipack",
@@ -26,6 +27,11 @@ export default function FaqPage() {
             </p>
           </div>
         </div>
+        <div className="w-full px-5">
+        <ContactCard portrait={true}/>
+
+        </div>
+        
       </div>
       <ClosingCta content={faqCta} isImageWide className="lg:min-h-[640px]" />
     </main>

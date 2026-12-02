@@ -93,7 +93,7 @@ export const softBox = {
       image: { src: "/products/19_sb-main.avif", alt: "Gambar variasi bentuk Soft Box" },
     },
     { caption: "Detail lipatan & struktur", image: { src: "/products/20_sb-fold.avif", alt: "Gambar detail lipatan" } },
-    { caption: "Permukaan cetak", image: { src: "", alt: "Gambar permukaan cetak" } },
+    { caption: "Permukaan cetak", image: { src: "/products/permukaan-cetak.avif", alt: "Gambar permukaan cetak" } },
   ],
 };
 

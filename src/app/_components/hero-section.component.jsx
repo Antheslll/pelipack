@@ -8,7 +8,9 @@ import { TitleLines } from "@/components/title-lines.component";
 export function HeroSection() {
   return (
     <section id="home" className="relative overflow-hidden bg-white">
-      <div className="container-page relative z-10 pt-10 lg:pt-[59px]">
+      {/* Di tablet gambar menjadi latar teks hero; di ukuran lain letaknya tidak berubah. */}
+      <div className="relative">
+      <div className="container-page relative z-10 pt-10 md:max-lg:pb-10 lg:pt-[59px]">
         <p className="inline-flex min-h-[34px] items-center gap-2.5 rounded-full bg-brand-tint px-[14px] py-1.5 text-xs font-bold uppercase text-brand sm:min-w-[352px]">
           <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-brand" />
           {hero.badge}
@@ -42,7 +44,7 @@ export function HeroSection() {
         </ul>
       </div>
 
-      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] lg:absolute lg:left-[33%] lg:right-[max(1.5rem,calc((100%-1200px)/2))] lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
+      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] md:max-lg:absolute md:max-lg:inset-0 md:max-lg:mt-0 md:max-lg:!h-auto md:max-lg:!aspect-auto md:max-lg:[&_img]:object-right lg:absolute lg:left-[33%] lg:right-[max(1.5rem,calc((100%-1200px)/2))] lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
         <ImagePlaceholder
           image={hero.image}
           sizes="(min-width: 1280px) 800px, (min-width: 1024px) 67vw, 100vw"
@@ -57,6 +59,10 @@ export function HeroSection() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-white to-transparent"
         />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-white from-30% via-white/80 via-65% to-white/25 md:max-lg:block"
+        />
 
         <div
           className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-6 lg:top-[47px] lg:h-[132px]"
@@ -67,6 +73,7 @@ export function HeroSection() {
           <p className="mt-[15px] text-[15px] font-bold leading-5">{hero.categoryCard.title}</p>
           <p className="mt-1 text-xs text-copy">{hero.categoryCard.caption}</p>
         </div>
+      </div>
       </div>
 
       <HeroHighlights />

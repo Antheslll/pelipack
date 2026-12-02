@@ -1,5 +1,6 @@
 import { Manrope } from "next/font/google";
 
+import { PageEffects } from "@/components/page-effects.component";
 import { SiteFooter } from "@/components/site-footer.component";
 import { SiteHeader } from "@/components/site-header.component";
 import { WhatsappFloatingButton } from "@/components/whatsapp-floating-button.component";
@@ -21,10 +22,12 @@ export default function RootLayout({ children }) {
   return (
     <html lang="id" className={manrope.variable} data-scroll-behavior="smooth">
       <body className="font-sans antialiased">
-        <SiteHeader />
-        {children}
-        <SiteFooter />
-        <WhatsappFloatingButton />
+        <PageEffects>
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+          <WhatsappFloatingButton />
+        </PageEffects>
       </body>
     </html>
   );

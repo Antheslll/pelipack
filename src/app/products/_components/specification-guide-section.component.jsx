@@ -5,6 +5,7 @@ import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { TitleLines } from "@/components/title-lines.component";
 
 import { specificationGuide } from "../_data/product-page.data";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function SpecificationGuideSection() {
   const { checklist, cta } = specificationGuide;
@@ -47,8 +48,8 @@ export function SpecificationGuideSection() {
             {specificationGuide.description}
           </p>
           <ul className="mt-[35px] grid gap-x-5 gap-y-4 sm:grid-cols-2">
-            {specificationGuide.items.map((item) => (
-              <li
+            {specificationGuide.items.map((item, index) => (
+              <MotionCard as="li" index={index}
                 key={item.number}
                 className="relative min-h-[156px] rounded-2xl border border-line p-[21px]"
               >
@@ -62,7 +63,7 @@ export function SpecificationGuideSection() {
                   {item.number}
                 </span>
                 <p className="mt-3.5 text-sm leading-[22px] text-copy">{item.description}</p>
-              </li>
+              </MotionCard>
             ))}
           </ul>
           <ButtonLink href={cta.href} hasArrow className="mt-[29px] min-h-[52px]">

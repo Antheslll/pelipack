@@ -3,6 +3,7 @@ import { SectionHeader } from "@/components/section-header.component";
 
 import { materialSection, productMaterials } from "../_data/product-page.data";
 import { InfoBanner } from "./info-banner.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function MaterialGridSection() {
   return (
@@ -17,8 +18,8 @@ export function MaterialGridSection() {
         </InfoBanner>
 
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {productMaterials.map((material) => (
-            <li key={material.number} className="flex flex-col rounded-2xl bg-surface p-2.5">
+          {productMaterials.map((material, index) => (
+            <MotionCard as="li" index={index} key={material.number} className="flex flex-col rounded-2xl bg-surface p-2.5">
               <div className="relative aspect-[265/180] overflow-hidden rounded-[10px]">
                 <ImagePlaceholder image={material.image} sizes="(min-width: 1024px) 265px, 100vw" />
               </div>
@@ -37,7 +38,7 @@ export function MaterialGridSection() {
                   <dd className="text-sm font-bold">{material.application}</dd>
                 </dl>
               </div>
-            </li>
+            </MotionCard>
           ))}
         </ul>
       </div>

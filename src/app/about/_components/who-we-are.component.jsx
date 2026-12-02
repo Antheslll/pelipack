@@ -4,6 +4,7 @@ import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { TitleLines } from "@/components/title-lines.component";
 
 import { whoWeAre } from "../_data/about-page.data";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function WhoWeAre() {
   const { timeline } = whoWeAre;
@@ -37,7 +38,7 @@ export function WhoWeAre() {
             ))}
           </div>
 
-          <div className="relative z-10 mt-12 grid grid-cols-2 gap-x-4 sm:grid-cols-[1fr_auto] rounded-[18px] bg-white px-7 pb-6 pt-[38px] lg:mt-[68px] xl:grid-cols-[300px_1fr]">
+          <MotionCard as="div" className="relative z-10 mt-12 grid grid-cols-2 gap-x-4 sm:grid-cols-[1fr_auto] md:grid-cols-[0.5fr_auto] rounded-[18px] bg-white px-7 pb-6 pt-[38px] md:max-lg:mx-auto md:max-lg:w-full md:max-lg:max-w-[440px] md:max-lg:grid-cols-2 md:max-lg:gap-x-6 lg:mt-[68px] xl:grid-cols-[300px_1fr]">
             <div>
               <div aria-hidden="true" className="flex h-6 items-center gap-1">
                 <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-tint">
@@ -56,7 +57,7 @@ export function WhoWeAre() {
               </p>
               <p className="text-sm text-copy">{timeline.end.caption}</p>
             </div>
-          </div>
+          </MotionCard>
         </div>
       </div>
     </section>

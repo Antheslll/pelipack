@@ -1,6 +1,7 @@
 import { advantages, advantagesSection } from "../_data/advantages.data";
 import { Icon } from "@/components/icon.component";
 import { SectionHeader } from "@/components/section-header.component";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function AdvantagesSection() {
   const { cta } = advantagesSection;
@@ -25,8 +26,8 @@ export function AdvantagesSection() {
         </SectionHeader>
 
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
-          {advantages.map((advantage) => (
-            <li
+          {advantages.map((advantage, index) => (
+            <MotionCard as="li" index={index}
               key={advantage.number}
               className="relative min-h-[300px] rounded-[18px] bg-white p-[26px] lg:p-5 xl:p-[26px]"
             >
@@ -44,7 +45,7 @@ export function AdvantagesSection() {
                 ))}
               </h3>
               <p className="mt-[22px] text-sm leading-[23px] text-copy">{advantage.description}</p>
-            </li>
+            </MotionCard>
           ))}
         </ul>
       </div>

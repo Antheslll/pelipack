@@ -10,7 +10,8 @@ export function BrandCard({ brand, isSelected, detailId, onSelect }) {
       onClick={onSelect}
       aria-expanded={isSelected}
       aria-controls={isSelected ? detailId : undefined}
-      className={`group relative flex h-[190px] w-full flex-col overflow-hidden rounded-2xl border bg-white px-3 pb-3.5 text-left sm:h-[230px] sm:px-[19px] sm:pb-[17px] lg:max-xl:px-3 ${isSelected ? "border-brand ring-1 ring-brand" : "border-line hover:border-brand"}`}
+      // Di HP (<768px) kartu hanya tampilan: tanpa hover, tanpa sorotan terpilih, dan tidak bisa diketuk.
+      className={`group relative flex h-[190px] w-full flex-col overflow-hidden rounded-2xl border bg-white px-3 pb-3.5 text-left max-md:pointer-events-none max-md:!border-line max-md:!ring-0 sm:h-[230px] sm:px-[19px] sm:pb-[17px] lg:max-xl:px-3 ${isSelected ? "border-brand ring-1 ring-brand" : "border-line hover:border-brand"}`}
     >
       <span className="flex flex-1 items-center justify-center">
         <BrandLogo logo={brand.logo} />
@@ -23,7 +24,7 @@ export function BrandCard({ brand, isSelected, detailId, onSelect }) {
       {/* Pratinjau saat hover atau fokus keyboard (perangkat dengan kursor). */}
       <span
         aria-hidden="true"
-        className={`pointer-events-none absolute inset-0 hidden opacity-0 transition-opacity [@media(hover:hover)]:block ${isSelected ? "" : "group-hover:opacity-100 group-focus-visible:opacity-100"}`}
+        className={`pointer-events-none absolute inset-0 hidden opacity-0 transition-opacity [@media(hover:hover)]:block max-md:!hidden ${isSelected ? "" : "group-hover:opacity-100 group-focus-visible:opacity-100"}`}
       >
         <span className="absolute inset-0">
           <ImagePlaceholder image={brand.images[0]} sizes="285px" isLabelHidden />

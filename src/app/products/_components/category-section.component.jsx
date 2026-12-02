@@ -3,6 +3,7 @@ import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { SectionHeader } from "@/components/section-header.component";
 
 import { categories, categorySection } from "../_data/product-page.data";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function CategorySection() {
   return (
@@ -13,8 +14,8 @@ export function CategorySection() {
           titleClassName="lg:text-[40px] lg:leading-[49px]"
         />
         <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:mt-[77px] lg:grid-cols-3">
-          {categories.map((category) => (
-            <li key={category.number} className="flex flex-col rounded-[18px] bg-surface p-3">
+          {categories.map((category, index) => (
+            <MotionCard as="li" index={index} key={category.number} className="flex flex-col rounded-[18px] bg-surface p-3">
               <div className="relative aspect-[362/300] overflow-hidden rounded-xl">
                 <ImagePlaceholder image={category.image} sizes="(min-width: 1024px) 362px, 100vw" />
                 <span className="absolute left-4 top-4 flex h-7 min-w-[46px] items-center justify-center rounded-full bg-white text-xs font-bold text-brand">
@@ -34,7 +35,7 @@ export function CategorySection() {
                   <Icon name="arrow-right" className="size-4" />
                 </a>
               </div>
-            </li>
+            </MotionCard>
           ))}
         </ul>
       </div>

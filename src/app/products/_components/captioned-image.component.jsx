@@ -29,7 +29,7 @@ export function CaptionedImage({
         </span>
       )}
       <figcaption
-        className={`absolute bottom-5 left-4 flex min-h-7 items-center rounded-full px-[13px] py-1 text-xs font-bold ${CAPTION_CLASSES[captionTone]}`}
+        className={`absolute bottom-5 left-4 flex min-h-7 items-center rounded-full px-[13px] py-1 text-[10px] md:text-xs font-bold ${CAPTION_CLASSES[captionTone]}`}
       >
         {item.caption}
       </figcaption>

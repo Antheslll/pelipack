@@ -15,19 +15,20 @@ export function CorrugatedBoxSection() {
           titleClassName="lg:text-[40px] lg:leading-[49px]"
         />
 
-        <div className="mt-12 grid gap-5 lg:mt-[61px] lg:grid-cols-[760fr_420fr] lg:grid-rows-[230px_230px]">
+        {/* Tablet: gambar utama selebar penuh, dua gambar kecil berdampingan. */}
+        <div className="mt-12 grid gap-5 md:max-lg:grid-cols-2 lg:mt-[61px] lg:grid-cols-[760fr_420fr] lg:grid-rows-[230px_230px]">
           <CaptionedImage
             item={mainItem}
             captionTone="navy"
             hasSampleBadge
-            className="aspect-[760/480] lg:row-span-2 lg:aspect-auto"
+            className="aspect-[760/480] md:max-lg:col-span-2 lg:row-span-2 lg:aspect-auto"
           />
           {detailItems.map((item) => (
             <CaptionedImage
               key={item.caption}
               item={item}
               captionTone="navy"
-              className="aspect-[420/230] lg:aspect-auto"
+              className="aspect-[420/230] md:max-lg:aspect-[4/3] lg:aspect-auto"
             />
           ))}
         </div>

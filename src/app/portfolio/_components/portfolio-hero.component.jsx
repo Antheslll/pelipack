@@ -4,6 +4,7 @@ import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { PageIntro } from "@/components/page-intro.component";
 
 import { portfolioHero } from "../_data/portfolio-page.data";
+import { MotionCard } from "@/components/motion-card.component";
 
 export function PortfolioHero() {
   const { documentationCard, primaryCta, secondaryCta, sideImages } = portfolioHero;
@@ -46,13 +47,13 @@ export function PortfolioHero() {
               {portfolioHero.sampleBadge}
             </span>
           </div>
-          {sideImages.map((item) => (
-            <div key={item.label} className="relative overflow-hidden rounded-2xl max-sm:aspect-square">
+          {sideImages.map((item, index) => (
+            <MotionCard as="div" index={index} key={item.label} className="relative overflow-hidden rounded-2xl max-sm:aspect-square">
               <ImagePlaceholder image={item.image} sizes="(min-width: 1024px) 220px, 50vw" labelClassName="items-center justify-center pb-12" />
               <span className="absolute bottom-4 left-3.5 flex h-[26px] items-center rounded-full bg-white/95 px-3 text-xs font-bold">
                 {item.label}
               </span>
-            </div>
+            </MotionCard>
           ))}
 
           <div className="flex min-h-[104px] w-full max-sm:col-span-2 sm:absolute sm:-bottom-8 sm:left-3 sm:w-[230px] items-center gap-4 rounded-r-2xl rounded-l-lg bg-white pr-2.5 shadow-float lg:-left-[60px] lg:bottom-[26px] lg:bg-white lg:shadow-none">
