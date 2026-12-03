@@ -32,7 +32,8 @@ Component global ada di `src/components/`; data kontak, navigasi, dan footer di 
 - **API client:** `apiClient` (`src/services/api-client.js`): axios, `baseURL` `/api`, timeout 60 detik.
 - **Validasi:** `src/schemas/quotation.schema.js`: `createQuotationSchema({ minTargetDate })`, `getFieldErrors(issues)`, `IMAGE_TYPES`, `MAX_FILE_SIZE_MB`, `MAX_TOTAL_FILE_SIZE_BYTES`, `FILE_FIELDS`. Error per field: `{ [namaField]: pesan }`.
 - **Token desain** (`@theme` di `src/app/globals.css`): `--font-sans` (Manrope); warna `brand`, `brand-strong`, `brand-light`, `brand-tint`, `ink`, `copy`, `muted`, `surface`, `line`, `border`, `navy`, `navy-soft`, `night`; `--shadow-float`. Utility `container-page` (konten 1200px) dan `scrollbar-none`. Hanya tema terang.
-- **Aset:** logo (`public/logo-pelipack-hd.png`, `logo-pelipack-w-hd.png`) dan gambar home di `public/hero-section/`, `public/about-us-section/`. `file.svg`, `globe.svg`, `window.svg`, dan `src/app/favicon.ico` bawaan starter.
+- **Aset:** logo (`public/logo-pelipack-hd.png`, `logo-pelipack-w-hd.png`) dan gambar home di `public/hero-section/`, `public/about-us-section/`. `file.svg`, `globe.svg`, `window.svg` bawaan starter. Ikon situs (`src/app/favicon.ico`, `icon.png`, `apple-icon.png`) dibuat dari simbol logo Pelipack.
+- **SEO:** `src/app/sitemap.js` (`/sitemap.xml`; halaman baru ditambahkan ke `ROUTES`) dan `src/app/robots.js` (`/robots.txt`, `/api/` tidak diindeks). Alamat situs dari `siteUrl` di `site.data.js`.
 
 ### Generator: `plopfile.mjs` (opsional)
 

@@ -1,5 +1,4 @@
 import { ButtonLink } from "@/components/button-link.component";
-import { Icon } from "@/components/icon.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { PageIntro } from "@/components/page-intro.component";
 

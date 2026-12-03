@@ -1,3 +1,6 @@
+/** Alamat publik website; dipakai footer, sitemap, dan robots. */
+export const siteUrl = "https://pelipack.id";
+
 // Data global: kontak, navigasi, header, dan footer.
 // Link "#" = halaman tujuannya belum ada.
 
@@ -62,5 +65,5 @@ export const footer = {
     { day: "Minggu", time: "Tutup", isClosed: true },
   ],
   copyright: "© 2026 Pelipack. Seluruh hak dilindungi.",
-  website: { label: "pelipack.id", href: "https://pelipack.id" },
+  website: { label: "pelipack.id", href: siteUrl },
 };
