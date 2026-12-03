@@ -5,11 +5,15 @@ import { Icon } from "@/components/icon.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 import { TitleLines } from "@/components/title-lines.component";
 
+const DESKTOP_BACKDROP_CLASSES =
+  "lg:bg-[linear-gradient(to_bottom,#eeeff3_0px,#f4f4f8_80px,#f9f9fd_160px,#f4f6fa_240px,#f0f1f6_320px,#eaebf0_385px,#ffffff_420px,#f7f6fb_480px,#fcfdfd_560px,#ffffff_100%)]";
+
 export function HeroSection() {
   return (
     <section id="home" className="relative overflow-hidden bg-white">
-      {/* Di tablet gambar menjadi latar teks hero; di ukuran lain letaknya tidak berubah. */}
-      <div className="relative">
+      {/* Tablet: gambar menjadi latar teks hero. Desktop: latar disamakan dengan warna tepi kiri
+          gambar agar hero tampak penuh dari tepi kiri sampai tepi kanan layar. */}
+      <div className={`relative ${DESKTOP_BACKDROP_CLASSES}`}>
       <div className="container-page relative z-10 pt-10 md:max-lg:pb-10 lg:pt-[59px]">
         <p className="inline-flex min-h-[34px] items-center gap-2.5 rounded-full bg-brand-tint px-[14px] py-1.5 text-xs font-bold uppercase text-brand sm:min-w-[352px]">
           <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-brand" />
@@ -44,17 +48,15 @@ export function HeroSection() {
         </ul>
       </div>
 
-      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] md:max-lg:absolute md:max-lg:inset-0 md:max-lg:mt-0 md:max-lg:!h-auto md:max-lg:!aspect-auto md:max-lg:[&_img]:object-right lg:absolute lg:left-[33%] lg:right-[max(1.5rem,calc((100%-1200px)/2))] lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
-        <ImagePlaceholder
-          image={hero.image}
-          sizes="(min-width: 1280px) 800px, (min-width: 1024px) 67vw, 100vw"
-          isPriority
-          placeholderClassName="!bg-linear-to-bl !from-[#a9b6bf] !to-[#eef1f3] lg:pl-24"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-white via-white/10 via-35% to-transparent lg:block"
-        />
+      <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] md:max-lg:absolute md:max-lg:inset-0 md:max-lg:mt-0 md:max-lg:!h-auto md:max-lg:!aspect-auto md:max-lg:[&_img]:object-right lg:absolute lg:left-[max(33%,calc(100%-1300px))] lg:right-0 lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
+        <div className="absolute inset-0 lg:mask-l-from-65% lg:max-xl:mask-l-from-35% lg:[&_img]:object-right">
+          <ImagePlaceholder
+            image={hero.image}
+            sizes="(min-width: 1280px) 1300px, (min-width: 1024px) 67vw, 100vw"
+            isPriority
+            placeholderClassName="!bg-linear-to-bl !from-[#a9b6bf] !to-[#eef1f3] lg:pl-24"
+          />
+        </div>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-white to-transparent"
@@ -65,7 +67,7 @@ export function HeroSection() {
         />
 
         <div
-          className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-6 lg:top-[47px] lg:h-[132px]"
+          className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-[calc(max(1.5rem,(100vw-1200px)/2)+1.5rem)] lg:top-[47px] lg:h-[132px]"
         >
           <span className="flex size-10 items-center justify-center rounded-[10px] bg-brand-tint text-brand">
             <Icon name="box" />

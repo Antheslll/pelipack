@@ -19,6 +19,13 @@ const IMAGE_FADE_CLASSES = {
 const BLENDED_IMAGE_CLASSES =
   "aspect-square mask-t-from-85% lg:bottom-0 lg:mask-l-from-88% min-[1441px]:mask-r-from-90%";
 
+// `isImageExtended`: gambar 1420x1024 (persegi asli ditambah ruang di kanan). Posisi dan tinggi
+// objek sama dengan versi persegi; di HP tablet hanya bagian persegi kirinya yang tampil.
+const EXTENDED_IMAGE_CLASSES =
+  "aspect-square max-lg:[&_img]:object-left mask-t-from-85% lg:aspect-[1420/1024] lg:bottom-0 lg:mask-l-from-90% min-[1441px]:mask-r-from-90%";
+const IMAGE_WIDTH_CLASSES = "lg:w-[40%] lg:max-w-[576px]";
+const EXTENDED_WIDTH_CLASSES = "lg:w-[55.47%] lg:max-w-[799px]";
+
 // Sama dengan ukuran gambar di desktop: lebar 40% layar, maksimal 576px.
 const IMAGE_SIZE = "min(40vw, 576px)";
 // Gradasi kanan menggantikan gradasi kiri secara bertahap di sekitar tengah gambar.
@@ -77,7 +84,8 @@ const THEME_CLASSES = {
  * Section ajakan di akhir halaman.
  * content: { image, title, paragraphs, actions: [{label, href, variant, hasArrow, icon}],
  *            footnote?, contacts?: [{icon, label, href}],
- *            backdrop?: { left: string[], right: string[] } (hanya gambar di kanan) }
+ *            backdrop?: { left: string[], right: string[] } (hanya gambar di kanan),
+ *            isImageExtended?: boolean (hanya bersama backdrop) }
  */
 export function ClosingCta({
   content,
@@ -88,12 +96,15 @@ export function ClosingCta({
 }) {
   const styles = THEME_CLASSES[theme];
   const backdrop = !isImageLeft && content.backdrop ? getBackdropStyle(content.backdrop) : null;
+  const isExtended = Boolean(backdrop && content.isImageExtended);
+  const widthClasses = isExtended ? EXTENDED_WIDTH_CLASSES : IMAGE_WIDTH_CLASSES;
+  const blendedClasses = isExtended ? EXTENDED_IMAGE_CLASSES : BLENDED_IMAGE_CLASSES;
   let sectionClasses = styles.section;
   if (backdrop) sectionClasses = "bg-(--cta-top) lg:[background:var(--cta-backdrop)]";
   else if (isImageLeft && theme === "navy") sectionClasses = NAVY_IMAGE_LEFT_CLASSES;
   else if (isImageWide) sectionClasses = WIDE_SECTION_CLASSES;
 
-  let imageClasses = `relative lg:absolute ${isImageLeft ? `lg:inset-y-0 lg:aspect-auto aspect-square max-lg:order-last lg:left-[max(0px,calc(50%-720px))] lg:w-[46%] lg:max-w-[662px] ${IMAGE_FADE_CLASSES.left}` : `z-20 lg:pointer-events-none lg:left-[min(60%,calc(50%+144px))] lg:w-[40%] lg:max-w-[576px] ${backdrop ? BLENDED_IMAGE_CLASSES : "aspect-[16/10] lg:inset-y-0 lg:aspect-auto"}`}`;
+  let imageClasses = `relative lg:absolute ${isImageLeft ? `lg:inset-y-0 lg:aspect-auto aspect-square max-lg:order-last lg:left-[max(0px,calc(50%-720px))] lg:w-[46%] lg:max-w-[662px] ${IMAGE_FADE_CLASSES.left}` : `z-20 lg:pointer-events-none lg:left-[min(60%,calc(50%+144px))] ${widthClasses} ${backdrop ? blendedClasses : "aspect-[16/10] lg:inset-y-0 lg:aspect-auto"}`}`;
   if (isImageWide) imageClasses = `relative ${WIDE_IMAGE_CLASSES}`;
 
   return (
