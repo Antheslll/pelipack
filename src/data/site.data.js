@@ -31,10 +31,8 @@ export const navigationLinks = [
   { label: "Home", href: "/" },
   { label: "Tentang Kami", href: "/about" },
   { label: "Produk", href: "/products" },
-  // Belum ada halaman tersendiri: mengarah ke section di home.
-  { label: "Industri", href: "/#industri" },
-  { label: "Kapabilitas", href: "/#kapabilitas" },
   { label: "Portofolio", href: "/portfolio" },
+  { label:"Hubungi Kami", href:"/contact" }
 ];
 
 export const headerCta = { label: "Ajukan Penawaran", href: "/contact#form" };

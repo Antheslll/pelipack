@@ -333,7 +333,9 @@ export const specificationGuide = {
 };
 
 export const productCta = {
-  image: { src: "/products/prod-cta-1x1.avif", alt: "Gambar latar: kemasan di podium" },
+  // Versi lebar dari prod-cta-1x1.avif: ujung kanan podium dilengkapi agar tidak terpotong.
+  image: { src: "/products/prod-cta-podium.avif", alt: "Gambar latar: kemasan di podium" },
+  isImageExtended: true,
   // Warna tepi gambar (atas ke bawah, tiap 10%) agar latar menyatu dengan gambar.
   // Perbarui jika gambar diganti, atau hapus untuk memakai warna tema.
   backdrop: {
