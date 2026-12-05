@@ -3,7 +3,8 @@ export const advantagesSection = {
   title: [
     { text: "Memahami Spesifikasi." },
     { text: "Menyesuaikan Solusi." },
-    { accent: "Mendukung Kebutuhan Produksi." },
+    { accent: "Mendukung Kebutuhan" },
+    { accent: "Produksi." },
   ],
   paragraphs: [
     "Memilih partner produksi kemasan bukan hanya tentang menentukan harga.",

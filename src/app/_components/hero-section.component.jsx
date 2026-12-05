@@ -33,19 +33,6 @@ export function HeroSection() {
             {hero.secondaryCta.label}
           </ButtonLink>
         </div>
-        <p className="mt-10 text-xs font-bold uppercase leading-4 text-muted">
-          {hero.productsLabel}
-        </p>
-        <ul className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[15px] font-bold leading-[22px]">
-          {hero.products.map((product, index) => (
-            <li key={product} className="flex items-center gap-2">
-              {product}
-              {index < hero.products.length - 1 && (
-                <span aria-hidden="true" className="size-[5px] rounded-full bg-brand" />
-              )}
-            </li>
-          ))}
-        </ul>
       </div>
 
       <div className="relative mt-8 h-[360px] sm:h-auto sm:aspect-[16/9] md:max-lg:absolute md:max-lg:inset-0 md:max-lg:mt-0 md:max-lg:!h-auto md:max-lg:!aspect-auto md:max-lg:[&_img]:object-right lg:absolute lg:left-[max(33%,calc(100%-1300px))] lg:right-0 lg:top-0 lg:mt-0 lg:aspect-auto lg:h-[800px]">
@@ -65,16 +52,6 @@ export function HeroSection() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 hidden bg-linear-to-r from-white from-30% via-white/80 via-65% to-white/25 md:max-lg:block"
         />
-
-        <div
-          className="absolute right-4 top-4 min-w-[190px] whitespace-nowrap rounded-2xl bg-white/90 p-5 shadow-float backdrop-blur lg:right-[calc(max(1.5rem,(100vw-1200px)/2)+1.5rem)] lg:top-[47px] lg:h-[132px]"
-        >
-          <span className="flex size-10 items-center justify-center rounded-[10px] bg-brand-tint text-brand">
-            <Icon name="box" />
-          </span>
-          <p className="mt-[15px] text-[15px] font-bold leading-5">{hero.categoryCard.title}</p>
-          <p className="mt-1 text-xs text-copy">{hero.categoryCard.caption}</p>
-        </div>
       </div>
       </div>
 

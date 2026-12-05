@@ -13,8 +13,6 @@ export const hero = {
   primaryCta: { label: "Jelajahi Produk Kami", href: "/portfolio" },
   secondaryCta: { label: "Konsultasikan Kebutuhan Anda", href: "/contact" },
   productsLabel: "Produk Utama",
-  products: ["Soft Box", "Corrugated Box", "Hard Box"],
-  categoryCard: { title: "3 Kategori Produk", caption: "Soft · Corrugated · Hard Box" },
   specificationCard: {
     number: "01",
     title: "Spesifikasi",
