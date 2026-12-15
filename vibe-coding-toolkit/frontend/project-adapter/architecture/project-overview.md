@@ -16,6 +16,7 @@ Sumber: kondisi aktual repository. Project Brief tidak ada.
 | `/` | company profile | carousel material, pilihan finishing, accordion FAQ |
 | `/about` | tentang perusahaan | - |
 | `/products` | kategori, detail produk, material, finishing, panduan spesifikasi | pilihan finishing |
+| `/products/finishing` | detail lima pilihan finishing (gambar belum diisi) | accordion FAQ |
 | `/portfolio` | portofolio per brand | filter, panel detail, galeri, muat lebih banyak |
 | `/faq` | 10 pertanyaan dalam 3 kategori | accordion, sorotan kategori aktif |
 | `/contact` | informasi kontak dan form penawaran | validasi form, upload file (belum terkirim, lihat `application-flow.md`) |

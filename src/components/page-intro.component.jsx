@@ -23,6 +23,18 @@ export function PageIntro({
           <li aria-hidden="true" className="font-normal text-muted">
             /
           </li>
+          {content.parent && (
+            <>
+              <li>
+                <Link href={content.parent.href} className="text-muted hover:text-brand">
+                  {content.parent.label}
+                </Link>
+              </li>
+              <li aria-hidden="true" className="font-normal text-muted">
+                /
+              </li>
+            </>
+          )}
           <li aria-current="page" className="text-brand">
             {content.breadcrumb}
           </li>

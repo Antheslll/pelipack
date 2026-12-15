@@ -12,6 +12,9 @@ import { ImagePlaceholder } from "./image-placeholder.component";
 export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
+  // Sub-halaman (mis. /products/finishing) ikut menandai menu induknya.
+  const isActiveLink = (href) =>
+    href === pathname || (href !== "/" && pathname.startsWith(`${href}/`));
 
   const handleCloseMenu = () => setIsMenuOpen(false);
 
@@ -41,7 +44,7 @@ export function SiteHeader() {
           <nav aria-label="Navigasi utama">
             <ul className="flex gap-[34px]">
               {navigationLinks.map((link) => {
-                const isActive = link.href === pathname;
+                const isActive = isActiveLink(link.href);
 
                 return (
                   <li key={link.label}>
@@ -92,7 +95,7 @@ export function SiteHeader() {
                 key={link.label}
                 href={link.href}
                 onClick={handleCloseMenu}
-                className={`py-3 text-[15px] font-bold ${link.href === pathname ? "text-brand" : "text-ink"}`}
+                className={`py-3 text-[15px] font-bold ${isActiveLink(link.href) ? "text-brand" : "text-ink"}`}
               >
                 {link.label}
               </Link>
