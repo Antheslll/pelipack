@@ -49,7 +49,7 @@ export const footer = {
     { label: "Hard Box", href: "/products#hard-box" },
     { label: "Konsultasi Kebutuhan", href: "/contact" },
     { label: "Desain & Artwork", href: "/#keunggulan" },
-    { label: "Printing & Finishing", href: "/products#finishing" },
+    { label: "Printing & Finishing", href: "/products/finishing" },
   ],
   contactTitle: "Kontak",
   hoursTitle: "Jam Operasional",

@@ -1,6 +1,7 @@
 import { logo } from "@/data/site.data";
 
 import { ButtonLink } from "./button-link.component";
+import { Eyebrow } from "./eyebrow.component";
 import { Icon } from "./icon.component";
 import { ImagePlaceholder } from "./image-placeholder.component";
 import { TitleLines } from "./title-lines.component";
@@ -82,7 +83,7 @@ const THEME_CLASSES = {
 
 /**
  * Section ajakan di akhir halaman.
- * content: { image, title, paragraphs, actions: [{label, href, variant, hasArrow, icon}],
+ * content: { image, eyebrow?, title, paragraphs, actions: [{label, href, variant, hasArrow, icon}],
  *            footnote?, contacts?: [{icon, label, href}],
  *            backdrop?: { left: string[], right: string[] } (hanya gambar di kanan),
  *            isImageExtended?: boolean (hanya bersama backdrop) }
@@ -138,8 +139,13 @@ export function ClosingCta({
               placeholderClassName="rounded-md !p-0"
             />
           </div>
+          {content.eyebrow && (
+            <div className="mt-10">
+              <Eyebrow tone="dark">{content.eyebrow}</Eyebrow>
+            </div>
+          )}
           <h2
-            className={`mt-9 text-3xl font-bold leading-tight text-white sm:text-4xl xl:text-[44px] xl:leading-[56px] ${isImageLeft ? "" : "lg:max-w-[58%] xl:max-w-[700px]"}`}
+            className={`${content.eyebrow ? "mt-5" : "mt-9"} text-3xl font-bold leading-tight text-white sm:text-4xl xl:text-[44px] xl:leading-[56px] ${isImageLeft ? "" : "lg:max-w-[58%] xl:max-w-[700px]"}`}
           >
             <TitleLines lines={content.title} accentClassName={styles.accent} />
           </h2>

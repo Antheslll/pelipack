@@ -7,6 +7,7 @@ src/app/                        App Router: layout.js (header dan footer), page.
 src/app/_components/            component milik halaman home (`/`)
 src/app/_data/                  konten, link, dan path gambar halaman home
 src/app/about|products|portfolio|faq/   feature: page.js, _components/, _data/
+src/app/products/finishing/             sub-halaman: page.js, _components/, _data/
 src/app/contact/                feature: page.js, _components/, _data/, _hooks/, _services/
 src/app/api/, src/server/       backend (lihat adapter backend)
 src/schemas/                    schema Zod bersama frontend dan backend
