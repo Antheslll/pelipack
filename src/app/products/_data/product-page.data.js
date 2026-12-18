@@ -241,8 +241,7 @@ export const printingSection = {
     image: { src: "/products/1.avif", alt: "Gambar offset printing" },
   },
   finishingLabel: "Pilihan Finishing",
-  notice:
-    "Pilihan finishing lainnya dapat ditambahkan setelah dikonfirmasi berdasarkan layanan yang tersedia.",
+  finishingLink: { label: "Lihat Detail Finishing", href: "/products/finishing" },
 };
 
 export const productFinishings = [

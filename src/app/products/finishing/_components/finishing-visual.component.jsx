@@ -19,7 +19,6 @@ export function FinishingVisual({ visual, insetSide = "right", className = "" })
       />
       <figcaption className="absolute left-5 right-5 top-5 flex flex-wrap items-start justify-between gap-2">
         <span className={BADGE_CLASSES}>{visual.label}</span>
-        <span className={BADGE_CLASSES}>{sampleBadge}</span>
       </figcaption>
       <div
         className={`absolute bottom-0 w-[44%] max-w-[222px] rounded-2xl bg-white p-1.5 ${insetSide === "left" ? "left-[18px]" : "right-[18px]"}`}
