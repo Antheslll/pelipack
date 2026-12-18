@@ -61,7 +61,7 @@ export const finishingTypes = [
     shortName: "Matte",
     summary: "Permukaan dengan karakteristik matte atau doff.",
     characteristic: "Permukaan dengan efek matte atau doff",
-    image: { src: "/finishing/vector.avif", alt: "matte-lamination-image" },
+    image: { src: "/finishing/Vector.avif", alt: "matte-lamination-image" },
   },
   {
     id: "glossy-lamination",
@@ -70,7 +70,7 @@ export const finishingTypes = [
     shortName: "Glossy",
     summary: "Permukaan dengan karakteristik mengilap.",
     characteristic: "Permukaan mengilap dan memantulkan cahaya",
-    image: { src: "/finishing/vector (1).avif", alt: "glossy-lamination-image" },
+    image: { src: "/finishing/Vector (1).avif", alt: "glossy-lamination-image" },
   },
   {
     id: "emboss",
@@ -79,7 +79,7 @@ export const finishingTypes = [
     shortName: "Emboss",
     summary: "Efek timbul pada elemen tertentu di permukaan kemasan.",
     characteristic: "Memberikan efek timbul pada permukaan",
-    image: { src: "/finishing/vector (2).avif", alt: "emboss-image" },
+    image: { src: "/finishing/Vector (2).avif", alt: "emboss-image" },
   },
   {
     id: "hot-foil",
@@ -88,7 +88,7 @@ export const finishingTypes = [
     shortName: "Hot Foil / Poly",
     summary: "Aksen lapisan foil pada bagian tertentu sesuai desain.",
     characteristic: "Memberikan aksen lapisan foil",
-    image: { src: "/finishing/vector (3).avif", alt: "hot-foil-image" },
+    image: { src: "/finishing/Vector (3).avif", alt: "hot-foil-image" },
   },
   {
     id: "spot-uv",
@@ -97,7 +97,7 @@ export const finishingTypes = [
     shortName: "Spot UV",
     summary: "Efek mengilap pada area tertentu yang dipilih.",
     characteristic: "Efek mengilap pada area tertentu",
-    image: { src: "/finishing/vector (4).avif", alt: "spot-uv-image" },
+    image: { src: "/finishing/Vector (4).avif", alt: "spot-uv-image" },
   },
 ];
 
@@ -121,8 +121,8 @@ export const matteDetail = {
   link: consultLink,
   visual: {
     label: "Permukaan matte / doff",
-    image: { src: "/finishing/vector (5).avif", alt: "Gambar permukaan Matte Lamination" },
-    insetImage: { src: "/finishing/vector (6).avif", alt: applicationCaption },
+    image: { src: "/finishing/Vector (5).avif", alt: "Gambar permukaan Matte Lamination" },
+    insetImage: { src: "/finishing/Vector (6).avif", alt: applicationCaption },
     insetCaption: applicationCaption,
   },
 };
@@ -147,8 +147,8 @@ export const glossyDetail = {
   link: consultLink,
   visual: {
     label: "Pantulan cahaya pada permukaan glossy",
-    image: { src: "/finishing/vector (7).avif", alt: "Gambar permukaan Glossy Lamination" },
-    insetImage: { src: "/finishing/vector (8).avif", alt: applicationCaption },
+    image: { src: "/finishing/Vector (7).avif", alt: "Gambar permukaan Glossy Lamination" },
+    insetImage: { src: "/finishing/Vector (8).avif", alt: applicationCaption },
     insetCaption: applicationCaption,
   },
 };
@@ -173,8 +173,8 @@ export const embossDetail = {
   link: consultLink,
   visual: {
     label: "Efek timbul terlihat melalui pencahayaan samping",
-    image: { src: "/finishing/vector (9).avif", alt: "Gambar permukaan Emboss" },
-    insetImage: { src: "/finishing/vector (10).avif", alt: applicationCaption },
+    image: { src: "/finishing/Vector (9).avif", alt: "Gambar permukaan Emboss" },
+    insetImage: { src: "/finishing/Vector (10).avif", alt: applicationCaption },
     insetCaption: applicationCaption,
   },
 };
@@ -195,8 +195,8 @@ export const hotFoilDetail = {
   link: consultLink,
   visual: {
     label: "Warna foil pada visual hanya contoh",
-    image: { src: "/finishing/vector (11).avif", alt: "Gambar permukaan Hot Foil / Poly" },
-    insetImage: { src: "/finishing/vector (12).avif", alt: applicationCaption },
+    image: { src: "/finishing/Vector (11).avif", alt: "Gambar permukaan Hot Foil / Poly" },
+    insetImage: { src: "/finishing/Vector (12).avif", alt: applicationCaption },
     insetCaption: applicationCaption,
   },
 };
@@ -217,8 +217,8 @@ export const spotUvDetail = {
   link: consultLink,
   visual: {
     label: "Area glossy vs area non-glossy",
-    image: { src: "/finishing/vector (13).avif", alt: "Gambar permukaan Spot UV" },
-    insetImage: { src: "/finishing/vector (14).avif", alt: applicationCaption },
+    image: { src: "/finishing/Vector (13).avif", alt: "Gambar permukaan Spot UV" },
+    insetImage: { src: "/finishing/Vector (14).avif", alt: applicationCaption },
     insetCaption: applicationCaption,
   },
 };
