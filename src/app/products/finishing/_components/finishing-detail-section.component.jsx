@@ -35,7 +35,7 @@ export function FinishingDetailSection({ content, tone = "white", isImageLeft = 
   const styles = TONES[tone];
 
   return (
-    <section id={content.id} className={`scroll-mt-4 py-16 lg:py-[130px] ${styles.section}`}>
+    <section id={content.id} className={`scroll-mt-4 py-6 lg:py-[130px] ${styles.section}`}>
       <div className="container-page grid items-start gap-10 lg:grid-cols-2 lg:gap-x-[72px]">
         <FinishingVisual
           visual={content.visual}

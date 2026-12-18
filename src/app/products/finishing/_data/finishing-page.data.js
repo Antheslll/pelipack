@@ -279,12 +279,12 @@ export const finishingFaq = {
     {
       number: "05",
       question: "Apakah beberapa jenis finishing dapat digunakan dalam satu kemasan?",
-      answer: PENDING_ANSWER,
+      answer: "Ya, beberapa jenis finishing dapat dikombinasikan dalam satu kemasan untuk menghasilkan tampilan yang lebih menarik dan eksklusif. Misalnya, kombinasi Matte Lamination dengan Spot UV, Emboss dengan Hot Foil, atau teknik finishing lainnya sesuai kebutuhan desain dan karakter kemasan.",
     },
     {
       number: "06",
       question: "Bagaimana menentukan finishing yang sesuai untuk kebutuhan kemasan?",
-      answer: PENDING_ANSWER,
+      answer: "Pemilihan finishing dapat disesuaikan dengan konsep desain, karakter produk, target pasar, serta kesan yang ingin ditampilkan. Finishing matte cocok untuk tampilan elegan, glossy untuk kesan mengilap, sedangkan Spot UV, Emboss, dan Hot Foil dapat digunakan untuk menonjolkan elemen desain tertentu. Pemilihan juga perlu mempertimbangkan kesesuaian material dan kebutuhan produksi.",
     },
   ],
 };

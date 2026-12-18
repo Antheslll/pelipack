@@ -26,7 +26,7 @@ export function FinishingComparison() {
           </div>
           <ol className="divide-y divide-line border-t border-line bg-white">
             {finishingTypes.map((type) => (
-              <li key={type.id} className={`${ROW_CLASSES} min-h-24 py-4`}>
+              <li key={type.id} className={`${ROW_CLASSES} min-h-18 py-4`}>
                 <span className="text-[13px] font-bold text-brand">{type.number}</span>
                 <div className="flex items-center gap-4 sm:gap-6">
                   <span className="relative h-16 w-[92px] shrink-0 overflow-hidden rounded-lg">

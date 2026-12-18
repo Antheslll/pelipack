@@ -24,8 +24,8 @@ export function FinishingHero() {
                 {secondaryCta.label}
               </ButtonLink>
             </div>
-            <p className="mt-8 text-[11px] font-bold uppercase text-muted">{listTitle}</p>
-            <ul className="mt-2 flex flex-wrap gap-[7px]">
+            <p className="portrait:hidden md:[@media(orientation:portrait)]:block mt-8 text-[11px] font-bold uppercase text-muted">{listTitle}</p>
+            <ul className="portrait:hidden md:[@media(orientation:portrait)]:flex mt-2 flex flex-wrap gap-[7px]">
               {finishingTypes.map((type) => (
                 <li
                   key={type.id}

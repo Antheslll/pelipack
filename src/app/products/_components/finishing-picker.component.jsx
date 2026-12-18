@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 
+import { ButtonLink } from "@/components/button-link.component";
 import { ImagePlaceholder } from "@/components/image-placeholder.component";
 
 import { printingSection, productFinishings } from "../_data/product-page.data";
-import { InfoBanner } from "./info-banner.component";
 
 export function FinishingPicker() {
   const [activeId, setActiveId] = useState(productFinishings[0].id);
@@ -64,9 +64,13 @@ export function FinishingPicker() {
         })}
       </ul>
 
-      <InfoBanner className="mt-[18px] bg-white lg:!text-[13px]">
-        {printingSection.notice}
-      </InfoBanner>
+      <ButtonLink
+        href={printingSection.finishingLink.href}
+        hasArrow
+        className="mt-[18px] max-sm:w-full"
+      >
+        {printingSection.finishingLink.label}
+      </ButtonLink>
     </div>
   );
 }

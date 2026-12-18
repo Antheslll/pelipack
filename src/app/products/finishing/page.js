@@ -26,7 +26,7 @@ export default function FinishingPage() {
   return (
     <main>
       <FinishingHero />
-      <section className="py-16 lg:pb-[120px] lg:pt-[115px]">
+      <section className="py-16 max-md:hidden lg:pb-[120px] lg:pt-[115px]">
         <div className="container-page">
           <SectionHeader content={finishingIntro} />
         </div>
