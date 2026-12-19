@@ -31,6 +31,7 @@ export const navigationLinks = [
   { label: "Home", href: "/" },
   { label: "Tentang Kami", href: "/about" },
   { label: "Produk", href: "/products" },
+  { label: "Finishing", href: "/products/finishing" },
   { label: "Portofolio", href: "/portfolio" },
   { label:"Hubungi Kami", href:"/contact" }
 ];
