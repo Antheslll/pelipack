@@ -12,9 +12,12 @@ import { ImagePlaceholder } from "./image-placeholder.component";
 export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
-  // Sub-halaman (mis. /products/finishing) ikut menandai menu induknya.
-  const isActiveLink = (href) =>
-    href === pathname || (href !== "/" && pathname.startsWith(`${href}/`));
+  // Menu aktif = yang paling spesifik, jadi /products/finishing hanya menandai "Finishing".
+  const activeHref = navigationLinks
+    .map((link) => link.href)
+    .filter((href) => href === pathname || (href !== "/" && pathname.startsWith(`${href}/`)))
+    .sort((first, second) => second.length - first.length)[0];
+  const isActiveLink = (href) => href === activeHref;
 
   const handleCloseMenu = () => setIsMenuOpen(false);
 
